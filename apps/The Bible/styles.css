@@ -1,0 +1,25 @@
+:root { color-scheme: dark; font-family: Georgia, "Times New Roman", serif; background: #101722; color: #f4eddf; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+main { min-height: 100vh; display: grid; grid-template-columns: 220px minmax(0,1fr); }
+aside { display: grid; align-content: start; gap: 12px; padding: 18px; border-right: 1px solid #35404e; background: #151e2a; }
+aside header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+aside header img { width: 44px; height: 44px; border-radius: 9px; object-fit: cover; }
+aside header p { margin: 0; color: #c7b58c; font: 700 10px Inter, sans-serif; letter-spacing: .16em; }
+aside h1 { margin: 3px 0 0; font-size: 15px; }
+label { display: grid; gap: 5px; font: 700 11px Inter, sans-serif; color: #b8c1cc; }
+select, input { width: 100%; border: 1px solid #394757; border-radius: 8px; padding: 9px; background: #0d1420; color: #edf1f5; font: inherit; }
+.import { border: 1px solid #394757; border-radius: 8px; padding: 9px; cursor: pointer; }
+.import input { display: none; }
+article { min-width: 0; padding: 28px clamp(20px,5vw,70px); overflow: auto; }
+.heading { display: flex; align-items: end; gap: 8px; padding-bottom: 16px; border-bottom: 1px solid #35404e; }
+.heading div { flex: 1; }
+.heading p { margin: 0 0 5px; color: #c7b58c; font: 700 11px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.heading h2 { margin: 0; font-size: clamp(28px,4vw,42px); }
+.heading button { border: 1px solid #394757; border-radius: 8px; padding: 8px 10px; background: transparent; color: #dce2e8; cursor: pointer; font: 700 11px Inter, sans-serif; }
+.verses { max-width: 760px; margin-top: 22px; line-height: 1.78; }
+.verse { display: grid; grid-template-columns: 34px 1fr; gap: 8px; margin: 7px 0; }
+.verse sup { color: #c7b58c; font: 700 11px Inter, sans-serif; }
+.verse mark { background: #5d4d25; color: #fff8d8; }
+.empty { color: #9da7b3; font: 12px Inter, sans-serif; }
+@media (max-width:760px) { main { grid-template-columns: 1fr; grid-template-rows: auto 1fr; } aside { grid-template-columns: 1fr 90px; } aside header, aside label:first-of-type, .import { grid-column: 1/-1; } article { min-height: 500px; } }

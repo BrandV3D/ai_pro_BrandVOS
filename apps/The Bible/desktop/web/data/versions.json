@@ -1,0 +1,7840 @@
+[
+ {
+  "id": "kjv",
+  "name": "King James Bible",
+  "about": "The complete King James Version (1769 standard text), all 66 books, one verse per line.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Judges"
+   },
+   {
+    "code": "RUT",
+    "label": "Ruth"
+   },
+   {
+    "code": "1SA",
+    "label": "1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "2 Kings"
+   },
+   {
+    "code": "1CH",
+    "label": "1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "2 Chronicles"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nehemiah"
+   },
+   {
+    "code": "EST",
+    "label": "Esther"
+   },
+   {
+    "code": "JOB",
+    "label": "Job"
+   },
+   {
+    "code": "PSA",
+    "label": "Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Proverbs"
+   },
+   {
+    "code": "ECC",
+    "label": "Ecclesiastes"
+   },
+   {
+    "code": "SOL",
+    "label": "Song of Solomon"
+   },
+   {
+    "code": "ISA",
+    "label": "Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Jeremiah"
+   },
+   {
+    "code": "LAM",
+    "label": "Lamentations"
+   },
+   {
+    "code": "EZE",
+    "label": "Ezekiel"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malachi"
+   },
+   {
+    "code": "MAT",
+    "label": "Matthew"
+   },
+   {
+    "code": "MAR",
+    "label": "Mark"
+   },
+   {
+    "code": "LUK",
+    "label": "Luke"
+   },
+   {
+    "code": "JOH",
+    "label": "John"
+   },
+   {
+    "code": "ACT",
+    "label": "Acts"
+   },
+   {
+    "code": "ROM",
+    "label": "Romans"
+   },
+   {
+    "code": "1CO",
+    "label": "1 Corinthians"
+   },
+   {
+    "code": "2CO",
+    "label": "2 Corinthians"
+   },
+   {
+    "code": "GAL",
+    "label": "Galatians"
+   },
+   {
+    "code": "EPH",
+    "label": "Ephesians"
+   },
+   {
+    "code": "PHI",
+    "label": "Philippians"
+   },
+   {
+    "code": "COL",
+    "label": "Colossians"
+   },
+   {
+    "code": "1TH",
+    "label": "1 Thessalonians"
+   },
+   {
+    "code": "2TH",
+    "label": "2 Thessalonians"
+   },
+   {
+    "code": "1TI",
+    "label": "1 Timothy"
+   },
+   {
+    "code": "2TI",
+    "label": "2 Timothy"
+   },
+   {
+    "code": "TIT",
+    "label": "Titus"
+   },
+   {
+    "code": "PHM",
+    "label": "Philemon"
+   },
+   {
+    "code": "HEB",
+    "label": "Hebrews"
+   },
+   {
+    "code": "JAM",
+    "label": "James"
+   },
+   {
+    "code": "1PE",
+    "label": "1 Peter"
+   },
+   {
+    "code": "2PE",
+    "label": "2 Peter"
+   },
+   {
+    "code": "1JO",
+    "label": "1 John"
+   },
+   {
+    "code": "2JO",
+    "label": "2 John"
+   },
+   {
+    "code": "3JO",
+    "label": "3 John"
+   },
+   {
+    "code": "JUD",
+    "label": "Jude"
+   },
+   {
+    "code": "REV",
+    "label": "Revelation"
+   }
+  ]
+ },
+ {
+  "id": "classic",
+  "name": "Classic Bible",
+  "about": "The complete King James Version laid out like a classic printed Bible: each chapter set as running paragraphs.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Judges"
+   },
+   {
+    "code": "RUT",
+    "label": "Ruth"
+   },
+   {
+    "code": "1SA",
+    "label": "1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "2 Kings"
+   },
+   {
+    "code": "1CH",
+    "label": "1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "2 Chronicles"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nehemiah"
+   },
+   {
+    "code": "EST",
+    "label": "Esther"
+   },
+   {
+    "code": "JOB",
+    "label": "Job"
+   },
+   {
+    "code": "PSA",
+    "label": "Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Proverbs"
+   },
+   {
+    "code": "ECC",
+    "label": "Ecclesiastes"
+   },
+   {
+    "code": "SOL",
+    "label": "Song of Solomon"
+   },
+   {
+    "code": "ISA",
+    "label": "Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Jeremiah"
+   },
+   {
+    "code": "LAM",
+    "label": "Lamentations"
+   },
+   {
+    "code": "EZE",
+    "label": "Ezekiel"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malachi"
+   },
+   {
+    "code": "MAT",
+    "label": "Matthew"
+   },
+   {
+    "code": "MAR",
+    "label": "Mark"
+   },
+   {
+    "code": "LUK",
+    "label": "Luke"
+   },
+   {
+    "code": "JOH",
+    "label": "John"
+   },
+   {
+    "code": "ACT",
+    "label": "Acts"
+   },
+   {
+    "code": "ROM",
+    "label": "Romans"
+   },
+   {
+    "code": "1CO",
+    "label": "1 Corinthians"
+   },
+   {
+    "code": "2CO",
+    "label": "2 Corinthians"
+   },
+   {
+    "code": "GAL",
+    "label": "Galatians"
+   },
+   {
+    "code": "EPH",
+    "label": "Ephesians"
+   },
+   {
+    "code": "PHI",
+    "label": "Philippians"
+   },
+   {
+    "code": "COL",
+    "label": "Colossians"
+   },
+   {
+    "code": "1TH",
+    "label": "1 Thessalonians"
+   },
+   {
+    "code": "2TH",
+    "label": "2 Thessalonians"
+   },
+   {
+    "code": "1TI",
+    "label": "1 Timothy"
+   },
+   {
+    "code": "2TI",
+    "label": "2 Timothy"
+   },
+   {
+    "code": "TIT",
+    "label": "Titus"
+   },
+   {
+    "code": "PHM",
+    "label": "Philemon"
+   },
+   {
+    "code": "HEB",
+    "label": "Hebrews"
+   },
+   {
+    "code": "JAM",
+    "label": "James"
+   },
+   {
+    "code": "1PE",
+    "label": "1 Peter"
+   },
+   {
+    "code": "2PE",
+    "label": "2 Peter"
+   },
+   {
+    "code": "1JO",
+    "label": "1 John"
+   },
+   {
+    "code": "2JO",
+    "label": "2 John"
+   },
+   {
+    "code": "3JO",
+    "label": "3 John"
+   },
+   {
+    "code": "JUD",
+    "label": "Jude"
+   },
+   {
+    "code": "REV",
+    "label": "Revelation"
+   }
+  ]
+ },
+ {
+  "id": "old-testament",
+  "name": "Old Testament",
+  "about": "The 39 books of the Old Testament, King James Version.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Judges"
+   },
+   {
+    "code": "RUT",
+    "label": "Ruth"
+   },
+   {
+    "code": "1SA",
+    "label": "1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "2 Kings"
+   },
+   {
+    "code": "1CH",
+    "label": "1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "2 Chronicles"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nehemiah"
+   },
+   {
+    "code": "EST",
+    "label": "Esther"
+   },
+   {
+    "code": "JOB",
+    "label": "Job"
+   },
+   {
+    "code": "PSA",
+    "label": "Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Proverbs"
+   },
+   {
+    "code": "ECC",
+    "label": "Ecclesiastes"
+   },
+   {
+    "code": "SOL",
+    "label": "Song of Solomon"
+   },
+   {
+    "code": "ISA",
+    "label": "Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Jeremiah"
+   },
+   {
+    "code": "LAM",
+    "label": "Lamentations"
+   },
+   {
+    "code": "EZE",
+    "label": "Ezekiel"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malachi"
+   }
+  ]
+ },
+ {
+  "id": "new-testament",
+  "name": "New Testament",
+  "about": "The 27 books of the New Testament, King James Version.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "MAT",
+    "label": "Matthew"
+   },
+   {
+    "code": "MAR",
+    "label": "Mark"
+   },
+   {
+    "code": "LUK",
+    "label": "Luke"
+   },
+   {
+    "code": "JOH",
+    "label": "John"
+   },
+   {
+    "code": "ACT",
+    "label": "Acts"
+   },
+   {
+    "code": "ROM",
+    "label": "Romans"
+   },
+   {
+    "code": "1CO",
+    "label": "1 Corinthians"
+   },
+   {
+    "code": "2CO",
+    "label": "2 Corinthians"
+   },
+   {
+    "code": "GAL",
+    "label": "Galatians"
+   },
+   {
+    "code": "EPH",
+    "label": "Ephesians"
+   },
+   {
+    "code": "PHI",
+    "label": "Philippians"
+   },
+   {
+    "code": "COL",
+    "label": "Colossians"
+   },
+   {
+    "code": "1TH",
+    "label": "1 Thessalonians"
+   },
+   {
+    "code": "2TH",
+    "label": "2 Thessalonians"
+   },
+   {
+    "code": "1TI",
+    "label": "1 Timothy"
+   },
+   {
+    "code": "2TI",
+    "label": "2 Timothy"
+   },
+   {
+    "code": "TIT",
+    "label": "Titus"
+   },
+   {
+    "code": "PHM",
+    "label": "Philemon"
+   },
+   {
+    "code": "HEB",
+    "label": "Hebrews"
+   },
+   {
+    "code": "JAM",
+    "label": "James"
+   },
+   {
+    "code": "1PE",
+    "label": "1 Peter"
+   },
+   {
+    "code": "2PE",
+    "label": "2 Peter"
+   },
+   {
+    "code": "1JO",
+    "label": "1 John"
+   },
+   {
+    "code": "2JO",
+    "label": "2 John"
+   },
+   {
+    "code": "3JO",
+    "label": "3 John"
+   },
+   {
+    "code": "JUD",
+    "label": "Jude"
+   },
+   {
+    "code": "REV",
+    "label": "Revelation"
+   }
+  ]
+ },
+ {
+  "id": "hebrew-bible",
+  "name": "Hebrew Bible (Old Testament)",
+  "about": "The Old Testament with each book's Hebrew name. The text is the English King James translation of the Hebrew scriptures; the original Hebrew text is not included. Verse numbers follow the KJV, which differs from Hebrew printings in a few places (for example Psalm titles and Malachi 4).",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Bereshit · Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Shemot · Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Vayikra · Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Bamidbar · Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Devarim · Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Yehoshua · Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Shoftim · Judges"
+   },
+   {
+    "code": "RUT",
+    "label": "Rut · Ruth"
+   },
+   {
+    "code": "1SA",
+    "label": "Shmuel Alef · 1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "Shmuel Bet · 2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "Melakhim Alef · 1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "Melakhim Bet · 2 Kings"
+   },
+   {
+    "code": "1CH",
+    "label": "Divrei HaYamim Alef · 1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "Divrei HaYamim Bet · 2 Chronicles"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra · Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nechemyah · Nehemiah"
+   },
+   {
+    "code": "EST",
+    "label": "Ester · Esther"
+   },
+   {
+    "code": "JOB",
+    "label": "Iyov · Job"
+   },
+   {
+    "code": "PSA",
+    "label": "Tehillim · Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Mishlei · Proverbs"
+   },
+   {
+    "code": "ECC",
+    "label": "Kohelet · Ecclesiastes"
+   },
+   {
+    "code": "SOL",
+    "label": "Shir HaShirim · Song of Solomon"
+   },
+   {
+    "code": "ISA",
+    "label": "Yeshayahu · Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Yirmeyahu · Jeremiah"
+   },
+   {
+    "code": "LAM",
+    "label": "Eikhah · Lamentations"
+   },
+   {
+    "code": "EZE",
+    "label": "Yechezkel · Ezekiel"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel · Daniel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hoshea · Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Yoel · Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos · Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Ovadyah · Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Yonah · Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Mikhah · Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nachum · Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Chavakuk · Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Tzefanyah · Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Chaggai · Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zekharyah · Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malakhi · Malachi"
+   }
+  ]
+ },
+ {
+  "id": "tanakh",
+  "name": "Jewish Bible · Tanakh",
+  "about": "The books of the Hebrew Bible in the traditional Jewish order of the Tanakh: Torah (Teaching), Nevi'im (Prophets) and Ketuvim (Writings). The text is the English King James translation; verse numbers follow the KJV.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Bereshit · Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Shemot · Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Vayikra · Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Bamidbar · Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Devarim · Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Yehoshua · Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Shoftim · Judges"
+   },
+   {
+    "code": "1SA",
+    "label": "Shmuel Alef · 1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "Shmuel Bet · 2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "Melakhim Alef · 1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "Melakhim Bet · 2 Kings"
+   },
+   {
+    "code": "ISA",
+    "label": "Yeshayahu · Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Yirmeyahu · Jeremiah"
+   },
+   {
+    "code": "EZE",
+    "label": "Yechezkel · Ezekiel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hoshea · Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Yoel · Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos · Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Ovadyah · Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Yonah · Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Mikhah · Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nachum · Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Chavakuk · Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Tzefanyah · Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Chaggai · Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zekharyah · Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malakhi · Malachi"
+   },
+   {
+    "code": "PSA",
+    "label": "Tehillim · Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Mishlei · Proverbs"
+   },
+   {
+    "code": "JOB",
+    "label": "Iyov · Job"
+   },
+   {
+    "code": "SOL",
+    "label": "Shir HaShirim · Song of Solomon"
+   },
+   {
+    "code": "RUT",
+    "label": "Rut · Ruth"
+   },
+   {
+    "code": "LAM",
+    "label": "Eikhah · Lamentations"
+   },
+   {
+    "code": "ECC",
+    "label": "Kohelet · Ecclesiastes"
+   },
+   {
+    "code": "EST",
+    "label": "Ester · Esther"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel · Daniel"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra · Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nechemyah · Nehemiah"
+   },
+   {
+    "code": "1CH",
+    "label": "Divrei HaYamim Alef · 1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "Divrei HaYamim Bet · 2 Chronicles"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Torah",
+    "books": [
+     "GEN",
+     "EXO",
+     "LEV",
+     "NUM",
+     "DEU"
+    ]
+   },
+   {
+    "title": "Nevi'im",
+    "books": [
+     "JOS",
+     "JDG",
+     "1SA",
+     "2SA",
+     "1KI",
+     "2KI",
+     "ISA",
+     "JER",
+     "EZE",
+     "HOS",
+     "JOE",
+     "AMO",
+     "OBA",
+     "JON",
+     "MIC",
+     "NAH",
+     "HAB",
+     "ZEP",
+     "HAG",
+     "ZEC",
+     "MAL"
+    ]
+   },
+   {
+    "title": "Ketuvim",
+    "books": [
+     "PSA",
+     "PRO",
+     "JOB",
+     "SOL",
+     "RUT",
+     "LAM",
+     "ECC",
+     "EST",
+     "DAN",
+     "EZR",
+     "NEH",
+     "1CH",
+     "2CH"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "greek-nt",
+  "name": "Greek Bible (New Testament)",
+  "about": "The New Testament with each book's traditional Greek title. The text is the English King James translation of the Greek New Testament; the original Greek text is not included.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "MAT",
+    "label": "Matthew · ΚΑΤΑ ΜΑΘΘΑΙΟΝ"
+   },
+   {
+    "code": "MAR",
+    "label": "Mark · ΚΑΤΑ ΜΑΡΚΟΝ"
+   },
+   {
+    "code": "LUK",
+    "label": "Luke · ΚΑΤΑ ΛΟΥΚΑΝ"
+   },
+   {
+    "code": "JOH",
+    "label": "John · ΚΑΤΑ ΙΩΑΝΝΗΝ"
+   },
+   {
+    "code": "ACT",
+    "label": "Acts · ΠΡΑΞΕΙΣ ΑΠΟΣΤΟΛΩΝ"
+   },
+   {
+    "code": "ROM",
+    "label": "Romans · ΠΡΟΣ ΡΩΜΑΙΟΥΣ"
+   },
+   {
+    "code": "1CO",
+    "label": "1 Corinthians · ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ Α"
+   },
+   {
+    "code": "2CO",
+    "label": "2 Corinthians · ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ Β"
+   },
+   {
+    "code": "GAL",
+    "label": "Galatians · ΠΡΟΣ ΓΑΛΑΤΑΣ"
+   },
+   {
+    "code": "EPH",
+    "label": "Ephesians · ΠΡΟΣ ΕΦΕΣΙΟΥΣ"
+   },
+   {
+    "code": "PHI",
+    "label": "Philippians · ΠΡΟΣ ΦΙΛΙΠΠΗΣΙΟΥΣ"
+   },
+   {
+    "code": "COL",
+    "label": "Colossians · ΠΡΟΣ ΚΟΛΟΣΣΑΕΙΣ"
+   },
+   {
+    "code": "1TH",
+    "label": "1 Thessalonians · ΠΡΟΣ ΘΕΣΣΑΛΟΝΙΚΕΙΣ Α"
+   },
+   {
+    "code": "2TH",
+    "label": "2 Thessalonians · ΠΡΟΣ ΘΕΣΣΑΛΟΝΙΚΕΙΣ Β"
+   },
+   {
+    "code": "1TI",
+    "label": "1 Timothy · ΠΡΟΣ ΤΙΜΟΘΕΟΝ Α"
+   },
+   {
+    "code": "2TI",
+    "label": "2 Timothy · ΠΡΟΣ ΤΙΜΟΘΕΟΝ Β"
+   },
+   {
+    "code": "TIT",
+    "label": "Titus · ΠΡΟΣ ΤΙΤΟΝ"
+   },
+   {
+    "code": "PHM",
+    "label": "Philemon · ΠΡΟΣ ΦΙΛΗΜΟΝΑ"
+   },
+   {
+    "code": "HEB",
+    "label": "Hebrews · ΠΡΟΣ ΕΒΡΑΙΟΥΣ"
+   },
+   {
+    "code": "JAM",
+    "label": "James · ΙΑΚΩΒΟΥ"
+   },
+   {
+    "code": "1PE",
+    "label": "1 Peter · ΠΕΤΡΟΥ Α"
+   },
+   {
+    "code": "2PE",
+    "label": "2 Peter · ΠΕΤΡΟΥ Β"
+   },
+   {
+    "code": "1JO",
+    "label": "1 John · ΙΩΑΝΝΟΥ Α"
+   },
+   {
+    "code": "2JO",
+    "label": "2 John · ΙΩΑΝΝΟΥ Β"
+   },
+   {
+    "code": "3JO",
+    "label": "3 John · ΙΩΑΝΝΟΥ Γ"
+   },
+   {
+    "code": "JUD",
+    "label": "Jude · ΙΟΥΔΑ"
+   },
+   {
+    "code": "REV",
+    "label": "Revelation · ΑΠΟΚΑΛΥΨΙΣ ΙΩΑΝΝΟΥ"
+   }
+  ]
+ },
+ {
+  "id": "psalms",
+  "name": "Psalms",
+  "about": "All 150 Psalms, King James Version. (Folder name \"Palms\" read as the Book of Psalms.)",
+  "kind": "books",
+  "books": [
+   {
+    "code": "PSA",
+    "label": "Psalms"
+   }
+  ]
+ },
+ {
+  "id": "old-illustrated",
+  "name": "Old Illustrated Bible",
+  "about": "The complete King James Version with the illustration for each book named at the start of the book. The pictures themselves are in the app and in img/.",
+  "kind": "books",
+  "books": [
+   {
+    "code": "GEN",
+    "label": "Genesis"
+   },
+   {
+    "code": "EXO",
+    "label": "Exodus"
+   },
+   {
+    "code": "LEV",
+    "label": "Leviticus"
+   },
+   {
+    "code": "NUM",
+    "label": "Numbers"
+   },
+   {
+    "code": "DEU",
+    "label": "Deuteronomy"
+   },
+   {
+    "code": "JOS",
+    "label": "Joshua"
+   },
+   {
+    "code": "JDG",
+    "label": "Judges"
+   },
+   {
+    "code": "RUT",
+    "label": "Ruth"
+   },
+   {
+    "code": "1SA",
+    "label": "1 Samuel"
+   },
+   {
+    "code": "2SA",
+    "label": "2 Samuel"
+   },
+   {
+    "code": "1KI",
+    "label": "1 Kings"
+   },
+   {
+    "code": "2KI",
+    "label": "2 Kings"
+   },
+   {
+    "code": "1CH",
+    "label": "1 Chronicles"
+   },
+   {
+    "code": "2CH",
+    "label": "2 Chronicles"
+   },
+   {
+    "code": "EZR",
+    "label": "Ezra"
+   },
+   {
+    "code": "NEH",
+    "label": "Nehemiah"
+   },
+   {
+    "code": "EST",
+    "label": "Esther"
+   },
+   {
+    "code": "JOB",
+    "label": "Job"
+   },
+   {
+    "code": "PSA",
+    "label": "Psalms"
+   },
+   {
+    "code": "PRO",
+    "label": "Proverbs"
+   },
+   {
+    "code": "ECC",
+    "label": "Ecclesiastes"
+   },
+   {
+    "code": "SOL",
+    "label": "Song of Solomon"
+   },
+   {
+    "code": "ISA",
+    "label": "Isaiah"
+   },
+   {
+    "code": "JER",
+    "label": "Jeremiah"
+   },
+   {
+    "code": "LAM",
+    "label": "Lamentations"
+   },
+   {
+    "code": "EZE",
+    "label": "Ezekiel"
+   },
+   {
+    "code": "DAN",
+    "label": "Daniel"
+   },
+   {
+    "code": "HOS",
+    "label": "Hosea"
+   },
+   {
+    "code": "JOE",
+    "label": "Joel"
+   },
+   {
+    "code": "AMO",
+    "label": "Amos"
+   },
+   {
+    "code": "OBA",
+    "label": "Obadiah"
+   },
+   {
+    "code": "JON",
+    "label": "Jonah"
+   },
+   {
+    "code": "MIC",
+    "label": "Micah"
+   },
+   {
+    "code": "NAH",
+    "label": "Nahum"
+   },
+   {
+    "code": "HAB",
+    "label": "Habakkuk"
+   },
+   {
+    "code": "ZEP",
+    "label": "Zephaniah"
+   },
+   {
+    "code": "HAG",
+    "label": "Haggai"
+   },
+   {
+    "code": "ZEC",
+    "label": "Zechariah"
+   },
+   {
+    "code": "MAL",
+    "label": "Malachi"
+   },
+   {
+    "code": "MAT",
+    "label": "Matthew"
+   },
+   {
+    "code": "MAR",
+    "label": "Mark"
+   },
+   {
+    "code": "LUK",
+    "label": "Luke"
+   },
+   {
+    "code": "JOH",
+    "label": "John"
+   },
+   {
+    "code": "ACT",
+    "label": "Acts"
+   },
+   {
+    "code": "ROM",
+    "label": "Romans"
+   },
+   {
+    "code": "1CO",
+    "label": "1 Corinthians"
+   },
+   {
+    "code": "2CO",
+    "label": "2 Corinthians"
+   },
+   {
+    "code": "GAL",
+    "label": "Galatians"
+   },
+   {
+    "code": "EPH",
+    "label": "Ephesians"
+   },
+   {
+    "code": "PHI",
+    "label": "Philippians"
+   },
+   {
+    "code": "COL",
+    "label": "Colossians"
+   },
+   {
+    "code": "1TH",
+    "label": "1 Thessalonians"
+   },
+   {
+    "code": "2TH",
+    "label": "2 Thessalonians"
+   },
+   {
+    "code": "1TI",
+    "label": "1 Timothy"
+   },
+   {
+    "code": "2TI",
+    "label": "2 Timothy"
+   },
+   {
+    "code": "TIT",
+    "label": "Titus"
+   },
+   {
+    "code": "PHM",
+    "label": "Philemon"
+   },
+   {
+    "code": "HEB",
+    "label": "Hebrews"
+   },
+   {
+    "code": "JAM",
+    "label": "James"
+   },
+   {
+    "code": "1PE",
+    "label": "1 Peter"
+   },
+   {
+    "code": "2PE",
+    "label": "2 Peter"
+   },
+   {
+    "code": "1JO",
+    "label": "1 John"
+   },
+   {
+    "code": "2JO",
+    "label": "2 John"
+   },
+   {
+    "code": "3JO",
+    "label": "3 John"
+   },
+   {
+    "code": "JUD",
+    "label": "Jude"
+   },
+   {
+    "code": "REV",
+    "label": "Revelation"
+   }
+  ]
+ },
+ {
+  "id": "most-important",
+  "name": "The Most Important Book Ever Made",
+  "about": "The whole story of the Bible in 66 passages: the main point of every book, from Creation to the New Jerusalem.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Genesis: The Creation",
+    "art": "GEN",
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 1:1–5",
+      "code": "GEN",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Exodus: The Exodus",
+    "art": "EXO",
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 14:21–22",
+      "code": "EXO",
+      "from": [
+       14,
+       21
+      ],
+      "to": [
+       14,
+       22
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Leviticus: The Day of Atonement",
+    "art": "LEV",
+    "note": null,
+    "passages": [
+     {
+      "label": "Leviticus 16:29–30",
+      "code": "LEV",
+      "from": [
+       16,
+       29
+      ],
+      "to": [
+       16,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Numbers: The Pillar of Fire",
+    "art": "NUM",
+    "note": null,
+    "passages": [
+     {
+      "label": "Numbers 9:15–16",
+      "code": "NUM",
+      "from": [
+       9,
+       15
+      ],
+      "to": [
+       9,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Deuteronomy: The Promised Land in View",
+    "art": "DEU",
+    "note": null,
+    "passages": [
+     {
+      "label": "Deuteronomy 34:1–4",
+      "code": "DEU",
+      "from": [
+       34,
+       1
+      ],
+      "to": [
+       34,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Joshua: The Walls of Jericho",
+    "art": "JOS",
+    "note": null,
+    "passages": [
+     {
+      "label": "Joshua 6:20",
+      "code": "JOS",
+      "from": [
+       6,
+       20
+      ],
+      "to": [
+       6,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Judges: Gideon's Three Hundred",
+    "art": "JDG",
+    "note": null,
+    "passages": [
+     {
+      "label": "Judges 7:19–21",
+      "code": "JDG",
+      "from": [
+       7,
+       19
+      ],
+      "to": [
+       7,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ruth: Ruth in the Fields",
+    "art": "RUT",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ruth 1:16–17",
+      "code": "RUT",
+      "from": [
+       1,
+       16
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Samuel: David and Goliath",
+    "art": "1SA",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Samuel 17:45–50",
+      "code": "1SA",
+      "from": [
+       17,
+       45
+      ],
+      "to": [
+       17,
+       50
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Samuel: The Kingdom of David",
+    "art": "2SA",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Samuel 7:12–16",
+      "code": "2SA",
+      "from": [
+       7,
+       12
+      ],
+      "to": [
+       7,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Kings: Fire on Mount Carmel",
+    "art": "1KI",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Kings 18:36–39",
+      "code": "1KI",
+      "from": [
+       18,
+       36
+      ],
+      "to": [
+       18,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Kings: The Chariot of Fire",
+    "art": "2KI",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Kings 2:11–12",
+      "code": "2KI",
+      "from": [
+       2,
+       11
+      ],
+      "to": [
+       2,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Chronicles: The Ark Comes to Jerusalem",
+    "art": "1CH",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Chronicles 15:28",
+      "code": "1CH",
+      "from": [
+       15,
+       28
+      ],
+      "to": [
+       15,
+       28
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Chronicles: The Glory Fills the Temple",
+    "art": "2CH",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Chronicles 7:1–3",
+      "code": "2CH",
+      "from": [
+       7,
+       1
+      ],
+      "to": [
+       7,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ezra: Return and Rebuild",
+    "art": "EZR",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ezra 3:10–11",
+      "code": "EZR",
+      "from": [
+       3,
+       10
+      ],
+      "to": [
+       3,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nehemiah: Rebuilding the Walls",
+    "art": "NEH",
+    "note": null,
+    "passages": [
+     {
+      "label": "Nehemiah 4:17–18",
+      "code": "NEH",
+      "from": [
+       4,
+       17
+      ],
+      "to": [
+       4,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Esther: For Such a Time as This",
+    "art": "EST",
+    "note": null,
+    "passages": [
+     {
+      "label": "Esther 4:14",
+      "code": "EST",
+      "from": [
+       4,
+       14
+      ],
+      "to": [
+       4,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Job: Out of the Whirlwind",
+    "art": "JOB",
+    "note": null,
+    "passages": [
+     {
+      "label": "Job 38:1–4",
+      "code": "JOB",
+      "from": [
+       38,
+       1
+      ],
+      "to": [
+       38,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Psalms: The Lord Is My Shepherd",
+    "art": "PSA",
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 23",
+      "code": "PSA",
+      "from": [
+       23,
+       1
+      ],
+      "to": [
+       23,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Proverbs: The Way of Wisdom",
+    "art": "PRO",
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 4:7–18",
+      "code": "PRO",
+      "from": [
+       4,
+       7
+      ],
+      "to": [
+       4,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ecclesiastes: A Time for Everything",
+    "art": "ECC",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ecclesiastes 3:1–8",
+      "code": "ECC",
+      "from": [
+       3,
+       1
+      ],
+      "to": [
+       3,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Song of Solomon: My Beloved Is Mine",
+    "art": "SOL",
+    "note": null,
+    "passages": [
+     {
+      "label": "Song of Solomon 6:3",
+      "code": "SOL",
+      "from": [
+       6,
+       3
+      ],
+      "to": [
+       6,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Isaiah: The Peaceable Kingdom",
+    "art": "ISA",
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 11:6–9",
+      "code": "ISA",
+      "from": [
+       11,
+       6
+      ],
+      "to": [
+       11,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jeremiah: The Potter's House",
+    "art": "JER",
+    "note": null,
+    "passages": [
+     {
+      "label": "Jeremiah 18:1–6",
+      "code": "JER",
+      "from": [
+       18,
+       1
+      ],
+      "to": [
+       18,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lamentations: How Doth the City Sit Solitary",
+    "art": "LAM",
+    "note": null,
+    "passages": [
+     {
+      "label": "Lamentations 3:22–23",
+      "code": "LAM",
+      "from": [
+       3,
+       22
+      ],
+      "to": [
+       3,
+       23
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ezekiel: The Valley of Dry Bones",
+    "art": "EZE",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ezekiel 37:1–10",
+      "code": "EZE",
+      "from": [
+       37,
+       1
+      ],
+      "to": [
+       37,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Daniel: Daniel in the Lions' Den",
+    "art": "DAN",
+    "note": null,
+    "passages": [
+     {
+      "label": "Daniel 6:21–22",
+      "code": "DAN",
+      "from": [
+       6,
+       21
+      ],
+      "to": [
+       6,
+       22
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hosea: Love That Redeems",
+    "art": "HOS",
+    "note": null,
+    "passages": [
+     {
+      "label": "Hosea 11:4",
+      "code": "HOS",
+      "from": [
+       11,
+       4
+      ],
+      "to": [
+       11,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Joel: The Day of the Locust",
+    "art": "JOE",
+    "note": null,
+    "passages": [
+     {
+      "label": "Joel 2:25–28",
+      "code": "JOE",
+      "from": [
+       2,
+       25
+      ],
+      "to": [
+       2,
+       28
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Amos: The Plumb Line",
+    "art": "AMO",
+    "note": null,
+    "passages": [
+     {
+      "label": "Amos 7:7–8",
+      "code": "AMO",
+      "from": [
+       7,
+       7
+      ],
+      "to": [
+       7,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Obadiah: The Fall of Proud Edom",
+    "art": "OBA",
+    "note": null,
+    "passages": [
+     {
+      "label": "Obadiah 1:3–4",
+      "code": "OBA",
+      "from": [
+       1,
+       3
+      ],
+      "to": [
+       1,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jonah: Jonah and the Great Fish",
+    "art": "JON",
+    "note": null,
+    "passages": [
+     {
+      "label": "Jonah 1:17",
+      "code": "JON",
+      "from": [
+       1,
+       17
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Micah: Swords into Plowshares",
+    "art": "MIC",
+    "note": null,
+    "passages": [
+     {
+      "label": "Micah 4:3–4",
+      "code": "MIC",
+      "from": [
+       4,
+       3
+      ],
+      "to": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nahum: The Fall of Nineveh",
+    "art": "NAH",
+    "note": null,
+    "passages": [
+     {
+      "label": "Nahum 1:7–8",
+      "code": "NAH",
+      "from": [
+       1,
+       7
+      ],
+      "to": [
+       1,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Habakkuk: The Watchman's Tower",
+    "art": "HAB",
+    "note": null,
+    "passages": [
+     {
+      "label": "Habakkuk 2:1–4",
+      "code": "HAB",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Zephaniah: The Great Day of the Lord",
+    "art": "ZEP",
+    "note": null,
+    "passages": [
+     {
+      "label": "Zephaniah 3:17",
+      "code": "ZEP",
+      "from": [
+       3,
+       17
+      ],
+      "to": [
+       3,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Haggai: Build the House",
+    "art": "HAG",
+    "note": null,
+    "passages": [
+     {
+      "label": "Haggai 1:8",
+      "code": "HAG",
+      "from": [
+       1,
+       8
+      ],
+      "to": [
+       1,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Zechariah: The Lampstand and the Olive Trees",
+    "art": "ZEC",
+    "note": null,
+    "passages": [
+     {
+      "label": "Zechariah 4:1–6",
+      "code": "ZEC",
+      "from": [
+       4,
+       1
+      ],
+      "to": [
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Malachi: The Sun of Righteousness",
+    "art": "MAL",
+    "note": null,
+    "passages": [
+     {
+      "label": "Malachi 4:2",
+      "code": "MAL",
+      "from": [
+       4,
+       2
+      ],
+      "to": [
+       4,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Matthew: The Sermon on the Mount",
+    "art": "MAT",
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 5:1–12",
+      "code": "MAT",
+      "from": [
+       5,
+       1
+      ],
+      "to": [
+       5,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mark: The Resurrection",
+    "art": "MAR",
+    "note": null,
+    "passages": [
+     {
+      "label": "Mark 16:1–6",
+      "code": "MAR",
+      "from": [
+       16,
+       1
+      ],
+      "to": [
+       16,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Luke: The Nativity",
+    "art": "LUK",
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 2:8–14",
+      "code": "LUK",
+      "from": [
+       2,
+       8
+      ],
+      "to": [
+       2,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "John: The Light of the World",
+    "art": "JOH",
+    "note": null,
+    "passages": [
+     {
+      "label": "John 1:1–5",
+      "code": "JOH",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Acts: The Day of Pentecost",
+    "art": "ACT",
+    "note": null,
+    "passages": [
+     {
+      "label": "Acts 2:1–4",
+      "code": "ACT",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Romans: Justified by Faith",
+    "art": "ROM",
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 1:16–17",
+      "code": "ROM",
+      "from": [
+       1,
+       16
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Corinthians: The Greatest Is Love",
+    "art": "1CO",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 13:13",
+      "code": "1CO",
+      "from": [
+       13,
+       13
+      ],
+      "to": [
+       13,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Corinthians: Treasure in Earthen Vessels",
+    "art": "2CO",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Corinthians 4:6–7",
+      "code": "2CO",
+      "from": [
+       4,
+       6
+      ],
+      "to": [
+       4,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Galatians: The Fruit of the Spirit",
+    "art": "GAL",
+    "note": null,
+    "passages": [
+     {
+      "label": "Galatians 5:22–23",
+      "code": "GAL",
+      "from": [
+       5,
+       22
+      ],
+      "to": [
+       5,
+       23
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ephesians: The Whole Armour of God",
+    "art": "EPH",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 6:10–17",
+      "code": "EPH",
+      "from": [
+       6,
+       10
+      ],
+      "to": [
+       6,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Philippians: Rejoice in the Lord",
+    "art": "PHI",
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 4:4–7",
+      "code": "PHI",
+      "from": [
+       4,
+       4
+      ],
+      "to": [
+       4,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Colossians: Christ Above All",
+    "art": "COL",
+    "note": null,
+    "passages": [
+     {
+      "label": "Colossians 1:16–17",
+      "code": "COL",
+      "from": [
+       1,
+       16
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Thessalonians: The Lord Shall Descend",
+    "art": "1TH",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Thessalonians 4:16–17",
+      "code": "1TH",
+      "from": [
+       4,
+       16
+      ],
+      "to": [
+       4,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Thessalonians: Stand Fast",
+    "art": "2TH",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Thessalonians 3:13",
+      "code": "2TH",
+      "from": [
+       3,
+       13
+      ],
+      "to": [
+       3,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Timothy: Fight the Good Fight",
+    "art": "1TI",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Timothy 6:12",
+      "code": "1TI",
+      "from": [
+       6,
+       12
+      ],
+      "to": [
+       6,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Timothy: Finishing the Course",
+    "art": "2TI",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Timothy 4:7–8",
+      "code": "2TI",
+      "from": [
+       4,
+       7
+      ],
+      "to": [
+       4,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Titus: Set in Order in Crete",
+    "art": "TIT",
+    "note": null,
+    "passages": [
+     {
+      "label": "Titus 1:5",
+      "code": "TIT",
+      "from": [
+       1,
+       5
+      ],
+      "to": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Philemon: A Brother Beloved",
+    "art": "PHM",
+    "note": null,
+    "passages": [
+     {
+      "label": "Philemon 1:15–16",
+      "code": "PHM",
+      "from": [
+       1,
+       15
+      ],
+      "to": [
+       1,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hebrews: Through the Veil",
+    "art": "HEB",
+    "note": null,
+    "passages": [
+     {
+      "label": "Hebrews 10:19–22",
+      "code": "HEB",
+      "from": [
+       10,
+       19
+      ],
+      "to": [
+       10,
+       22
+      ]
+     }
+    ]
+   },
+   {
+    "title": "James: Faith That Works",
+    "art": "JAM",
+    "note": null,
+    "passages": [
+     {
+      "label": "James 2:15–17",
+      "code": "JAM",
+      "from": [
+       2,
+       15
+      ],
+      "to": [
+       2,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 Peter: Living Stones",
+    "art": "1PE",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Peter 2:4–5",
+      "code": "1PE",
+      "from": [
+       2,
+       4
+      ],
+      "to": [
+       2,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 Peter: Until the Day Star Arise",
+    "art": "2PE",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Peter 1:19",
+      "code": "2PE",
+      "from": [
+       1,
+       19
+      ],
+      "to": [
+       1,
+       19
+      ]
+     }
+    ]
+   },
+   {
+    "title": "1 John: Walk in the Light",
+    "art": "1JO",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 John 1:5–7",
+      "code": "1JO",
+      "from": [
+       1,
+       5
+      ],
+      "to": [
+       1,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2 John: Truth and Love",
+    "art": "2JO",
+    "note": null,
+    "passages": [
+     {
+      "label": "2 John 1:4–6",
+      "code": "2JO",
+      "from": [
+       1,
+       4
+      ],
+      "to": [
+       1,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3 John: Fellow Helpers to the Truth",
+    "art": "3JO",
+    "note": null,
+    "passages": [
+     {
+      "label": "3 John 1:5–8",
+      "code": "3JO",
+      "from": [
+       1,
+       5
+      ],
+      "to": [
+       1,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jude: Kept from Falling",
+    "art": "JUD",
+    "note": null,
+    "passages": [
+     {
+      "label": "Jude 1:24–25",
+      "code": "JUD",
+      "from": [
+       1,
+       24
+      ],
+      "to": [
+       1,
+       25
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Revelation: The New Jerusalem",
+    "art": "REV",
+    "note": null,
+    "passages": [
+     {
+      "label": "Revelation 21:1–4",
+      "code": "REV",
+      "from": [
+       21,
+       1
+      ],
+      "to": [
+       21,
+       4
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pocket",
+  "name": "Pocket Bible",
+  "about": "A small Bible to carry: the best-known chapters and passages, from Genesis 1 to Revelation 22.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Creation",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 1",
+      "code": "GEN",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Ten Commandments",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 20:1–17",
+      "code": "EXO",
+      "from": [
+       20,
+       1
+      ],
+      "to": [
+       20,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hear, O Israel",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Deuteronomy 6:4–9",
+      "code": "DEU",
+      "from": [
+       6,
+       4
+      ],
+      "to": [
+       6,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Two Ways",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 1",
+      "code": "PSA",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Shepherd Psalm",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 23",
+      "code": "PSA",
+      "from": [
+       23,
+       1
+      ],
+      "to": [
+       23,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Under the Shadow of the Almighty",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 91",
+      "code": "PSA",
+      "from": [
+       91,
+       1
+      ],
+      "to": [
+       91,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bless the Lord, O My Soul",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 103",
+      "code": "PSA",
+      "from": [
+       103,
+       1
+      ],
+      "to": [
+       103,
+       22
+      ]
+     }
+    ]
+   },
+   {
+    "title": "I Will Lift Up Mine Eyes",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 121",
+      "code": "PSA",
+      "from": [
+       121,
+       1
+      ],
+      "to": [
+       121,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Thou Hast Searched Me",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 139",
+      "code": "PSA",
+      "from": [
+       139,
+       1
+      ],
+      "to": [
+       139,
+       24
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Wisdom for Life",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 3",
+      "code": "PRO",
+      "from": [
+       3,
+       1
+      ],
+      "to": [
+       3,
+       35
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A Time for Everything",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ecclesiastes 3:1–8",
+      "code": "ECC",
+      "from": [
+       3,
+       1
+      ],
+      "to": [
+       3,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Suffering Servant",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 53",
+      "code": "ISA",
+      "from": [
+       53,
+       1
+      ],
+      "to": [
+       53,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Sermon on the Mount",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 5–7",
+      "code": "MAT",
+      "from": [
+       5,
+       1
+      ],
+      "to": [
+       7,
+       29
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Word Was Made Flesh",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 1:1–18",
+      "code": "JOH",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ye Must Be Born Again",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 3:1–21",
+      "code": "JOH",
+      "from": [
+       3,
+       1
+      ],
+      "to": [
+       3,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Let Not Your Heart Be Troubled",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 14",
+      "code": "JOH",
+      "from": [
+       14,
+       1
+      ],
+      "to": [
+       14,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "No Condemnation",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 8",
+      "code": "ROM",
+      "from": [
+       8,
+       1
+      ],
+      "to": [
+       8,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Love Chapter",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 13",
+      "code": "1CO",
+      "from": [
+       13,
+       1
+      ],
+      "to": [
+       13,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "He Is Risen",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 15:1–8",
+      "code": "1CO",
+      "from": [
+       15,
+       1
+      ],
+      "to": [
+       15,
+       8
+      ]
+     },
+     {
+      "label": "1 Corinthians 15:51–58",
+      "code": "1CO",
+      "from": [
+       15,
+       51
+      ],
+      "to": [
+       15,
+       58
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Armour of God",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 6:10–18",
+      "code": "EPH",
+      "from": [
+       6,
+       10
+      ],
+      "to": [
+       6,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Mind of Christ",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 2:1–11",
+      "code": "PHI",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Heroes of Faith",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Hebrews 11",
+      "code": "HEB",
+      "from": [
+       11,
+       1
+      ],
+      "to": [
+       11,
+       40
+      ]
+     }
+    ]
+   },
+   {
+    "title": "All Things New",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Revelation 21–22",
+      "code": "REV",
+      "from": [
+       21,
+       1
+      ],
+      "to": [
+       22,
+       21
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kids",
+  "name": "Kids Illustrated Bible",
+  "about": "Favourite Bible stories for children, in the words of the King James Bible, with pictures where the app has one.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "God Makes the World",
+    "art": "GEN",
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 1:1–5",
+      "code": "GEN",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       5
+      ]
+     },
+     {
+      "label": "Genesis 1:26–31",
+      "code": "GEN",
+      "from": [
+       1,
+       26
+      ],
+      "to": [
+       1,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Noah and the Big Boat",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 6:13–14",
+      "code": "GEN",
+      "from": [
+       6,
+       13
+      ],
+      "to": [
+       6,
+       14
+      ]
+     },
+     {
+      "label": "Genesis 6:19–22",
+      "code": "GEN",
+      "from": [
+       6,
+       19
+      ],
+      "to": [
+       6,
+       22
+      ]
+     },
+     {
+      "label": "Genesis 7:12",
+      "code": "GEN",
+      "from": [
+       7,
+       12
+      ],
+      "to": [
+       7,
+       12
+      ]
+     },
+     {
+      "label": "Genesis 9:13–15",
+      "code": "GEN",
+      "from": [
+       9,
+       13
+      ],
+      "to": [
+       9,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Joseph's Coat of Many Colours",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 37:3–4",
+      "code": "GEN",
+      "from": [
+       37,
+       3
+      ],
+      "to": [
+       37,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Baby Moses in the Basket",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 2:1–10",
+      "code": "EXO",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Crossing the Red Sea",
+    "art": "EXO",
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 14:21–22",
+      "code": "EXO",
+      "from": [
+       14,
+       21
+      ],
+      "to": [
+       14,
+       22
+      ]
+     },
+     {
+      "label": "Exodus 14:29",
+      "code": "EXO",
+      "from": [
+       14,
+       29
+      ],
+      "to": [
+       14,
+       29
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Ten Commandments",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 20:1–17",
+      "code": "EXO",
+      "from": [
+       20,
+       1
+      ],
+      "to": [
+       20,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Walls Fall Down",
+    "art": "JOS",
+    "note": null,
+    "passages": [
+     {
+      "label": "Joshua 6:20",
+      "code": "JOS",
+      "from": [
+       6,
+       20
+      ],
+      "to": [
+       6,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ruth Stays with Naomi",
+    "art": "RUT",
+    "note": null,
+    "passages": [
+     {
+      "label": "Ruth 1:16–17",
+      "code": "RUT",
+      "from": [
+       1,
+       16
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "David and Goliath",
+    "art": "1SA",
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Samuel 17:45–50",
+      "code": "1SA",
+      "from": [
+       17,
+       45
+      ],
+      "to": [
+       17,
+       50
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Lord Is My Shepherd",
+    "art": "PSA",
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 23",
+      "code": "PSA",
+      "from": [
+       23,
+       1
+      ],
+      "to": [
+       23,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Daniel and the Lions",
+    "art": "DAN",
+    "note": null,
+    "passages": [
+     {
+      "label": "Daniel 6:16–23",
+      "code": "DAN",
+      "from": [
+       6,
+       16
+      ],
+      "to": [
+       6,
+       23
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jonah and the Great Fish",
+    "art": "JON",
+    "note": null,
+    "passages": [
+     {
+      "label": "Jonah 1:17",
+      "code": "JON",
+      "from": [
+       1,
+       17
+      ],
+      "to": [
+       1,
+       17
+      ]
+     },
+     {
+      "label": "Jonah 2:10",
+      "code": "JON",
+      "from": [
+       2,
+       10
+      ],
+      "to": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Baby Jesus Is Born",
+    "art": "LUK",
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 2:1–20",
+      "code": "LUK",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Let the Little Children Come",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Mark 10:13–16",
+      "code": "MAR",
+      "from": [
+       10,
+       13
+      ],
+      "to": [
+       10,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jesus Calms the Storm",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Mark 4:35–41",
+      "code": "MAR",
+      "from": [
+       4,
+       35
+      ],
+      "to": [
+       4,
+       41
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Five Loaves and Two Fishes",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 6:5–14",
+      "code": "JOH",
+      "from": [
+       6,
+       5
+      ],
+      "to": [
+       6,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Good Samaritan",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 10:30–37",
+      "code": "LUK",
+      "from": [
+       10,
+       30
+      ],
+      "to": [
+       10,
+       37
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Lost Sheep",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 15:3–7",
+      "code": "LUK",
+      "from": [
+       15,
+       3
+      ],
+      "to": [
+       15,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Zacchaeus Climbs a Tree",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 19:1–10",
+      "code": "LUK",
+      "from": [
+       19,
+       1
+      ],
+      "to": [
+       19,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "He Is Risen!",
+    "art": "MAR",
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 28:1–10",
+      "code": "MAT",
+      "from": [
+       28,
+       1
+      ],
+      "to": [
+       28,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "God So Loved the World",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 3:16",
+      "code": "JOH",
+      "from": [
+       3,
+       16
+      ],
+      "to": [
+       3,
+       16
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "popular",
+  "name": "Popular Verses",
+  "about": "The best-known and most often quoted verses of the Bible.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "In the Beginning",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 1:1",
+      "code": "GEN",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       1
+      ]
+     },
+     {
+      "label": "John 1:1–5",
+      "code": "JOH",
+      "from": [
+       1,
+       1
+      ],
+      "to": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "For God So Loved the World",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 3:16",
+      "code": "JOH",
+      "from": [
+       3,
+       16
+      ],
+      "to": [
+       3,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Way, the Truth, and the Life",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 14:6",
+      "code": "JOH",
+      "from": [
+       14,
+       6
+      ],
+      "to": [
+       14,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Lord Is My Shepherd",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 23",
+      "code": "PSA",
+      "from": [
+       23,
+       1
+      ],
+      "to": [
+       23,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Trust in the Lord",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 3:5–6",
+      "code": "PRO",
+      "from": [
+       3,
+       5
+      ],
+      "to": [
+       3,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Plans of Peace",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Jeremiah 29:11",
+      "code": "JER",
+      "from": [
+       29,
+       11
+      ],
+      "to": [
+       29,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Wings as Eagles",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 40:28–31",
+      "code": "ISA",
+      "from": [
+       40,
+       28
+      ],
+      "to": [
+       40,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Be Strong and of a Good Courage",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Joshua 1:9",
+      "code": "JOS",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "I Can Do All Things",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 4:13",
+      "code": "PHI",
+      "from": [
+       4,
+       13
+      ],
+      "to": [
+       4,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "All Things Work Together for Good",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 8:28",
+      "code": "ROM",
+      "from": [
+       8,
+       28
+      ],
+      "to": [
+       8,
+       28
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Be Still",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 46:10",
+      "code": "PSA",
+      "from": [
+       46,
+       10
+      ],
+      "to": [
+       46,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Seek Ye First",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 6:33",
+      "code": "MAT",
+      "from": [
+       6,
+       33
+      ],
+      "to": [
+       6,
+       33
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Golden Rule",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 7:12",
+      "code": "MAT",
+      "from": [
+       7,
+       12
+      ],
+      "to": [
+       7,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "By Grace Through Faith",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 2:8–10",
+      "code": "EPH",
+      "from": [
+       2,
+       8
+      ],
+      "to": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Gift of God",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 3:23",
+      "code": "ROM",
+      "from": [
+       3,
+       23
+      ],
+      "to": [
+       3,
+       23
+      ]
+     },
+     {
+      "label": "Romans 6:23",
+      "code": "ROM",
+      "from": [
+       6,
+       23
+      ],
+      "to": [
+       6,
+       23
+      ]
+     },
+     {
+      "label": "Romans 5:8",
+      "code": "ROM",
+      "from": [
+       5,
+       8
+      ],
+      "to": [
+       5,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "He Was Wounded for Our Transgressions",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 53:5–6",
+      "code": "ISA",
+      "from": [
+       53,
+       5
+      ],
+      "to": [
+       53,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Faith Defined",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Hebrews 11:1",
+      "code": "HEB",
+      "from": [
+       11,
+       1
+      ],
+      "to": [
+       11,
+       1
+      ]
+     },
+     {
+      "label": "Hebrews 11:6",
+      "code": "HEB",
+      "from": [
+       11,
+       6
+      ],
+      "to": [
+       11,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Fruit of the Spirit",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Galatians 5:22–23",
+      "code": "GAL",
+      "from": [
+       5,
+       22
+      ],
+      "to": [
+       5,
+       23
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Charity",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 13:4–8",
+      "code": "1CO",
+      "from": [
+       13,
+       4
+      ],
+      "to": [
+       13,
+       8
+      ]
+     },
+     {
+      "label": "1 Corinthians 13:13",
+      "code": "1CO",
+      "from": [
+       13,
+       13
+      ],
+      "to": [
+       13,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Be Transformed",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 12:1–2",
+      "code": "ROM",
+      "from": [
+       12,
+       1
+      ],
+      "to": [
+       12,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "If We Confess",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 John 1:9",
+      "code": "1JO",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "All Scripture",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Timothy 3:16–17",
+      "code": "2TI",
+      "from": [
+       3,
+       16
+      ],
+      "to": [
+       3,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Great Commission",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 28:18–20",
+      "code": "MAT",
+      "from": [
+       28,
+       18
+      ],
+      "to": [
+       28,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Behold, I Stand at the Door",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Revelation 3:20",
+      "code": "REV",
+      "from": [
+       3,
+       20
+      ],
+      "to": [
+       3,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A New Heaven and a New Earth",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Revelation 21:1–4",
+      "code": "REV",
+      "from": [
+       21,
+       1
+      ],
+      "to": [
+       21,
+       4
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "helpful",
+  "name": "Helpful Verses",
+  "about": "Practical verses for everyday life: direction, wisdom, work, words, forgiveness and friendship.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "When You Need Direction",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 3:5–6",
+      "code": "PRO",
+      "from": [
+       3,
+       5
+      ],
+      "to": [
+       3,
+       6
+      ]
+     },
+     {
+      "label": "Psalms 119:105",
+      "code": "PSA",
+      "from": [
+       119,
+       105
+      ],
+      "to": [
+       119,
+       105
+      ]
+     },
+     {
+      "label": "Psalms 32:8",
+      "code": "PSA",
+      "from": [
+       32,
+       8
+      ],
+      "to": [
+       32,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Need Wisdom",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "James 1:5–6",
+      "code": "JAM",
+      "from": [
+       1,
+       5
+      ],
+      "to": [
+       1,
+       6
+      ]
+     },
+     {
+      "label": "Proverbs 2:6",
+      "code": "PRO",
+      "from": [
+       2,
+       6
+      ],
+      "to": [
+       2,
+       6
+      ]
+     },
+     {
+      "label": "Proverbs 4:7",
+      "code": "PRO",
+      "from": [
+       4,
+       7
+      ],
+      "to": [
+       4,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "What Doth the Lord Require",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Micah 6:8",
+      "code": "MIC",
+      "from": [
+       6,
+       8
+      ],
+      "to": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Doing Your Work Well",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Colossians 3:23–24",
+      "code": "COL",
+      "from": [
+       3,
+       23
+      ],
+      "to": [
+       3,
+       24
+      ]
+     },
+     {
+      "label": "Proverbs 16:3",
+      "code": "PRO",
+      "from": [
+       16,
+       3
+      ],
+      "to": [
+       16,
+       3
+      ]
+     },
+     {
+      "label": "Ecclesiastes 9:10",
+      "code": "ECC",
+      "from": [
+       9,
+       10
+      ],
+      "to": [
+       9,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Do Not Grow Weary",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Galatians 6:9–10",
+      "code": "GAL",
+      "from": [
+       6,
+       9
+      ],
+      "to": [
+       6,
+       10
+      ]
+     },
+     {
+      "label": "Isaiah 40:31",
+      "code": "ISA",
+      "from": [
+       40,
+       31
+      ],
+      "to": [
+       40,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Speaking Gently",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 15:1",
+      "code": "PRO",
+      "from": [
+       15,
+       1
+      ],
+      "to": [
+       15,
+       1
+      ]
+     },
+     {
+      "label": "James 1:19–20",
+      "code": "JAM",
+      "from": [
+       1,
+       19
+      ],
+      "to": [
+       1,
+       20
+      ]
+     },
+     {
+      "label": "Ephesians 4:29",
+      "code": "EPH",
+      "from": [
+       4,
+       29
+      ],
+      "to": [
+       4,
+       29
+      ]
+     },
+     {
+      "label": "Colossians 4:6",
+      "code": "COL",
+      "from": [
+       4,
+       6
+      ],
+      "to": [
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Forgiving Others",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 4:32",
+      "code": "EPH",
+      "from": [
+       4,
+       32
+      ],
+      "to": [
+       4,
+       32
+      ]
+     },
+     {
+      "label": "Matthew 6:14–15",
+      "code": "MAT",
+      "from": [
+       6,
+       14
+      ],
+      "to": [
+       6,
+       15
+      ]
+     },
+     {
+      "label": "Colossians 3:13",
+      "code": "COL",
+      "from": [
+       3,
+       13
+      ],
+      "to": [
+       3,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Treating Others Well",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 7:12",
+      "code": "MAT",
+      "from": [
+       7,
+       12
+      ],
+      "to": [
+       7,
+       12
+      ]
+     },
+     {
+      "label": "Philippians 2:3–4",
+      "code": "PHI",
+      "from": [
+       2,
+       3
+      ],
+      "to": [
+       2,
+       4
+      ]
+     },
+     {
+      "label": "Romans 12:10",
+      "code": "ROM",
+      "from": [
+       12,
+       10
+      ],
+      "to": [
+       12,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A Sound Mind",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Timothy 1:7",
+      "code": "2TI",
+      "from": [
+       1,
+       7
+      ],
+      "to": [
+       1,
+       7
+      ]
+     },
+     {
+      "label": "Romans 12:2",
+      "code": "ROM",
+      "from": [
+       12,
+       2
+      ],
+      "to": [
+       12,
+       2
+      ]
+     },
+     {
+      "label": "Philippians 4:8",
+      "code": "PHI",
+      "from": [
+       4,
+       8
+      ],
+      "to": [
+       4,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Rejoice and Give Thanks",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Thessalonians 5:16–18",
+      "code": "1TH",
+      "from": [
+       5,
+       16
+      ],
+      "to": [
+       5,
+       18
+      ]
+     },
+     {
+      "label": "Psalms 118:24",
+      "code": "PSA",
+      "from": [
+       118,
+       24
+      ],
+      "to": [
+       118,
+       24
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Strength for Today",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 4:13",
+      "code": "PHI",
+      "from": [
+       4,
+       13
+      ],
+      "to": [
+       4,
+       13
+      ]
+     },
+     {
+      "label": "Nehemiah 8:10",
+      "code": "NEH",
+      "from": [
+       8,
+       10
+      ],
+      "to": [
+       8,
+       10
+      ]
+     },
+     {
+      "label": "Isaiah 41:10",
+      "code": "ISA",
+      "from": [
+       41,
+       10
+      ],
+      "to": [
+       41,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Contentment",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 4:11–12",
+      "code": "PHI",
+      "from": [
+       4,
+       11
+      ],
+      "to": [
+       4,
+       12
+      ]
+     },
+     {
+      "label": "Hebrews 13:5",
+      "code": "HEB",
+      "from": [
+       13,
+       5
+      ],
+      "to": [
+       13,
+       5
+      ]
+     },
+     {
+      "label": "1 Timothy 6:6–8",
+      "code": "1TI",
+      "from": [
+       6,
+       6
+      ],
+      "to": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Friendship",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 17:17",
+      "code": "PRO",
+      "from": [
+       17,
+       17
+      ],
+      "to": [
+       17,
+       17
+      ]
+     },
+     {
+      "label": "Proverbs 27:17",
+      "code": "PRO",
+      "from": [
+       27,
+       17
+      ],
+      "to": [
+       27,
+       17
+      ]
+     },
+     {
+      "label": "Ecclesiastes 4:9–10",
+      "code": "ECC",
+      "from": [
+       4,
+       9
+      ],
+      "to": [
+       4,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Raising Children",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 22:6",
+      "code": "PRO",
+      "from": [
+       22,
+       6
+      ],
+      "to": [
+       22,
+       6
+      ]
+     },
+     {
+      "label": "Ephesians 6:1–4",
+      "code": "EPH",
+      "from": [
+       6,
+       1
+      ],
+      "to": [
+       6,
+       4
+      ]
+     },
+     {
+      "label": "Deuteronomy 6:6–7",
+      "code": "DEU",
+      "from": [
+       6,
+       6
+      ],
+      "to": [
+       6,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Giving Generously",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Corinthians 9:6–7",
+      "code": "2CO",
+      "from": [
+       9,
+       6
+      ],
+      "to": [
+       9,
+       7
+      ]
+     },
+     {
+      "label": "Acts 20:35",
+      "code": "ACT",
+      "from": [
+       20,
+       35
+      ],
+      "to": [
+       20,
+       35
+      ]
+     },
+     {
+      "label": "Proverbs 11:25",
+      "code": "PRO",
+      "from": [
+       11,
+       25
+      ],
+      "to": [
+       11,
+       25
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Guarding Your Heart",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 4:23–27",
+      "code": "PRO",
+      "from": [
+       4,
+       23
+      ],
+      "to": [
+       4,
+       27
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Doers of the Word",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "James 1:22–25",
+      "code": "JAM",
+      "from": [
+       1,
+       22
+      ],
+      "to": [
+       1,
+       25
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "times-of-need",
+  "name": "Times of Need Verses",
+  "about": "Verses of comfort and strength for hard times: fear, worry, grief, sickness, loneliness and danger.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "When You Are Afraid",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 41:10",
+      "code": "ISA",
+      "from": [
+       41,
+       10
+      ],
+      "to": [
+       41,
+       10
+      ]
+     },
+     {
+      "label": "Psalms 56:3–4",
+      "code": "PSA",
+      "from": [
+       56,
+       3
+      ],
+      "to": [
+       56,
+       4
+      ]
+     },
+     {
+      "label": "Joshua 1:9",
+      "code": "JOS",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     },
+     {
+      "label": "2 Timothy 1:7",
+      "code": "2TI",
+      "from": [
+       1,
+       7
+      ],
+      "to": [
+       1,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Anxious",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 4:6–7",
+      "code": "PHI",
+      "from": [
+       4,
+       6
+      ],
+      "to": [
+       4,
+       7
+      ]
+     },
+     {
+      "label": "1 Peter 5:7",
+      "code": "1PE",
+      "from": [
+       5,
+       7
+      ],
+      "to": [
+       5,
+       7
+      ]
+     },
+     {
+      "label": "Matthew 6:25–34",
+      "code": "MAT",
+      "from": [
+       6,
+       25
+      ],
+      "to": [
+       6,
+       34
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Weary",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 11:28–30",
+      "code": "MAT",
+      "from": [
+       11,
+       28
+      ],
+      "to": [
+       11,
+       30
+      ]
+     },
+     {
+      "label": "Isaiah 40:29–31",
+      "code": "ISA",
+      "from": [
+       40,
+       29
+      ],
+      "to": [
+       40,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Grieving",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 34:18",
+      "code": "PSA",
+      "from": [
+       34,
+       18
+      ],
+      "to": [
+       34,
+       18
+      ]
+     },
+     {
+      "label": "Matthew 5:4",
+      "code": "MAT",
+      "from": [
+       5,
+       4
+      ],
+      "to": [
+       5,
+       4
+      ]
+     },
+     {
+      "label": "John 11:25–26",
+      "code": "JOH",
+      "from": [
+       11,
+       25
+      ],
+      "to": [
+       11,
+       26
+      ]
+     },
+     {
+      "label": "Revelation 21:4",
+      "code": "REV",
+      "from": [
+       21,
+       4
+      ],
+      "to": [
+       21,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Brokenhearted",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 147:3",
+      "code": "PSA",
+      "from": [
+       147,
+       3
+      ],
+      "to": [
+       147,
+       3
+      ]
+     },
+     {
+      "label": "Psalms 30:5",
+      "code": "PSA",
+      "from": [
+       30,
+       5
+      ],
+      "to": [
+       30,
+       5
+      ]
+     },
+     {
+      "label": "Isaiah 61:1–3",
+      "code": "ISA",
+      "from": [
+       61,
+       1
+      ],
+      "to": [
+       61,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Feel Alone",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Deuteronomy 31:6",
+      "code": "DEU",
+      "from": [
+       31,
+       6
+      ],
+      "to": [
+       31,
+       6
+      ]
+     },
+     {
+      "label": "Hebrews 13:5–6",
+      "code": "HEB",
+      "from": [
+       13,
+       5
+      ],
+      "to": [
+       13,
+       6
+      ]
+     },
+     {
+      "label": "Psalms 27:10",
+      "code": "PSA",
+      "from": [
+       27,
+       10
+      ],
+      "to": [
+       27,
+       10
+      ]
+     },
+     {
+      "label": "Matthew 28:20",
+      "code": "MAT",
+      "from": [
+       28,
+       20
+      ],
+      "to": [
+       28,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are in Trouble",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 46:1–3",
+      "code": "PSA",
+      "from": [
+       46,
+       1
+      ],
+      "to": [
+       46,
+       3
+      ]
+     },
+     {
+      "label": "Psalms 50:15",
+      "code": "PSA",
+      "from": [
+       50,
+       15
+      ],
+      "to": [
+       50,
+       15
+      ]
+     },
+     {
+      "label": "Nahum 1:7",
+      "code": "NAH",
+      "from": [
+       1,
+       7
+      ],
+      "to": [
+       1,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Sick",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "James 5:14–15",
+      "code": "JAM",
+      "from": [
+       5,
+       14
+      ],
+      "to": [
+       5,
+       15
+      ]
+     },
+     {
+      "label": "Psalms 103:1–5",
+      "code": "PSA",
+      "from": [
+       103,
+       1
+      ],
+      "to": [
+       103,
+       5
+      ]
+     },
+     {
+      "label": "Jeremiah 17:14",
+      "code": "JER",
+      "from": [
+       17,
+       14
+      ],
+      "to": [
+       17,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Are Tempted",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 10:13",
+      "code": "1CO",
+      "from": [
+       10,
+       13
+      ],
+      "to": [
+       10,
+       13
+      ]
+     },
+     {
+      "label": "James 1:12",
+      "code": "JAM",
+      "from": [
+       1,
+       12
+      ],
+      "to": [
+       1,
+       12
+      ]
+     },
+     {
+      "label": "Hebrews 4:15–16",
+      "code": "HEB",
+      "from": [
+       4,
+       15
+      ],
+      "to": [
+       4,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Feel Weak",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Corinthians 12:9–10",
+      "code": "2CO",
+      "from": [
+       12,
+       9
+      ],
+      "to": [
+       12,
+       10
+      ]
+     },
+     {
+      "label": "Psalms 73:26",
+      "code": "PSA",
+      "from": [
+       73,
+       26
+      ],
+      "to": [
+       73,
+       26
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Have Failed",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 John 1:9",
+      "code": "1JO",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     },
+     {
+      "label": "Lamentations 3:22–23",
+      "code": "LAM",
+      "from": [
+       3,
+       22
+      ],
+      "to": [
+       3,
+       23
+      ]
+     },
+     {
+      "label": "Psalms 51:10–12",
+      "code": "PSA",
+      "from": [
+       51,
+       10
+      ],
+      "to": [
+       51,
+       12
+      ]
+     },
+     {
+      "label": "Micah 7:8",
+      "code": "MIC",
+      "from": [
+       7,
+       8
+      ],
+      "to": [
+       7,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Face Danger",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 91",
+      "code": "PSA",
+      "from": [
+       91,
+       1
+      ],
+      "to": [
+       91,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Wait for Help",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 121",
+      "code": "PSA",
+      "from": [
+       121,
+       1
+      ],
+      "to": [
+       121,
+       8
+      ]
+     },
+     {
+      "label": "Psalms 40:1–3",
+      "code": "PSA",
+      "from": [
+       40,
+       1
+      ],
+      "to": [
+       40,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When You Pass Through the Waters",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 43:1–3",
+      "code": "ISA",
+      "from": [
+       43,
+       1
+      ],
+      "to": [
+       43,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nothing Can Separate Us",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 8:28",
+      "code": "ROM",
+      "from": [
+       8,
+       28
+      ],
+      "to": [
+       8,
+       28
+      ]
+     },
+     {
+      "label": "Romans 8:31–39",
+      "code": "ROM",
+      "from": [
+       8,
+       31
+      ],
+      "to": [
+       8,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Peace I Leave with You",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 14:1–3",
+      "code": "JOH",
+      "from": [
+       14,
+       1
+      ],
+      "to": [
+       14,
+       3
+      ]
+     },
+     {
+      "label": "John 14:27",
+      "code": "JOH",
+      "from": [
+       14,
+       27
+      ],
+      "to": [
+       14,
+       27
+      ]
+     },
+     {
+      "label": "John 16:33",
+      "code": "JOH",
+      "from": [
+       16,
+       33
+      ],
+      "to": [
+       16,
+       33
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cast Thy Burden",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 55:22",
+      "code": "PSA",
+      "from": [
+       55,
+       22
+      ],
+      "to": [
+       55,
+       22
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prayers",
+  "name": "Prayers",
+  "about": "Prayers from the Bible, from the priestly blessing to the Lord's Prayer and the prayers of Paul.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "The Lord's Prayer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 6:9–13",
+      "code": "MAT",
+      "from": [
+       6,
+       9
+      ],
+      "to": [
+       6,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Priestly Blessing",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Numbers 6:24–26",
+      "code": "NUM",
+      "from": [
+       6,
+       24
+      ],
+      "to": [
+       6,
+       26
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Prayer of Jabez",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Chronicles 4:10",
+      "code": "1CH",
+      "from": [
+       4,
+       10
+      ],
+      "to": [
+       4,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hannah's Prayer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Samuel 2:1–10",
+      "code": "1SA",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Solomon's Prayer for Wisdom",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Kings 3:5–12",
+      "code": "1KI",
+      "from": [
+       3,
+       5
+      ],
+      "to": [
+       3,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Solomon's Prayer at the Temple",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Kings 8:22–30",
+      "code": "1KI",
+      "from": [
+       8,
+       22
+      ],
+      "to": [
+       8,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "title": "If My People",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Chronicles 7:14",
+      "code": "2CH",
+      "from": [
+       7,
+       14
+      ],
+      "to": [
+       7,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nehemiah's Prayer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Nehemiah 1:4–11",
+      "code": "NEH",
+      "from": [
+       1,
+       4
+      ],
+      "to": [
+       1,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A Prayer of Repentance",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 51:1–12",
+      "code": "PSA",
+      "from": [
+       51,
+       1
+      ],
+      "to": [
+       51,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Search Me, O God",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 139:1–12",
+      "code": "PSA",
+      "from": [
+       139,
+       1
+      ],
+      "to": [
+       139,
+       12
+      ]
+     },
+     {
+      "label": "Psalms 139:23–24",
+      "code": "PSA",
+      "from": [
+       139,
+       23
+      ],
+      "to": [
+       139,
+       24
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Let the Words of My Mouth",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 19:14",
+      "code": "PSA",
+      "from": [
+       19,
+       14
+      ],
+      "to": [
+       19,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Teach Us to Number Our Days",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 90:12–17",
+      "code": "PSA",
+      "from": [
+       90,
+       12
+      ],
+      "to": [
+       90,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Daniel's Prayer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Daniel 9:3–19",
+      "code": "DAN",
+      "from": [
+       9,
+       3
+      ],
+      "to": [
+       9,
+       19
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jonah's Prayer from the Fish",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Jonah 2",
+      "code": "JON",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Habakkuk's Prayer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Habakkuk 3:17–19",
+      "code": "HAB",
+      "from": [
+       3,
+       17
+      ],
+      "to": [
+       3,
+       19
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mary's Song",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 1:46–55",
+      "code": "LUK",
+      "from": [
+       1,
+       46
+      ],
+      "to": [
+       1,
+       55
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jesus Prays for His Disciples",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 17",
+      "code": "JOH",
+      "from": [
+       17,
+       1
+      ],
+      "to": [
+       17,
+       26
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Not My Will",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 26:39",
+      "code": "MAT",
+      "from": [
+       26,
+       39
+      ],
+      "to": [
+       26,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Father, Forgive Them",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 23:34",
+      "code": "LUK",
+      "from": [
+       23,
+       34
+      ],
+      "to": [
+       23,
+       34
+      ]
+     },
+     {
+      "label": "Luke 23:46",
+      "code": "LUK",
+      "from": [
+       23,
+       46
+      ],
+      "to": [
+       23,
+       46
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Paul's Prayer for the Ephesians",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 1:15–23",
+      "code": "EPH",
+      "from": [
+       1,
+       15
+      ],
+      "to": [
+       1,
+       23
+      ]
+     },
+     {
+      "label": "Ephesians 3:14–21",
+      "code": "EPH",
+      "from": [
+       3,
+       14
+      ],
+      "to": [
+       3,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Paul's Prayer for the Philippians",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Philippians 1:9–11",
+      "code": "PHI",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Paul's Prayer for the Colossians",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Colossians 1:9–12",
+      "code": "COL",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The God of Peace",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Hebrews 13:20–21",
+      "code": "HEB",
+      "from": [
+       13,
+       20
+      ],
+      "to": [
+       13,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Unto Him That Is Able",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Jude 1:24–25",
+      "code": "JUD",
+      "from": [
+       1,
+       24
+      ],
+      "to": [
+       1,
+       25
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Even So, Come",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Revelation 22:20–21",
+      "code": "REV",
+      "from": [
+       22,
+       20
+      ],
+      "to": [
+       22,
+       21
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "womens",
+  "name": "Women's Bible Verses",
+  "about": "Women of the Bible and verses often shared by and for women.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Male and Female Created He Them",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 1:27–28",
+      "code": "GEN",
+      "from": [
+       1,
+       27
+      ],
+      "to": [
+       1,
+       28
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sarah Laughs",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Genesis 18:9–14",
+      "code": "GEN",
+      "from": [
+       18,
+       9
+      ],
+      "to": [
+       18,
+       14
+      ]
+     },
+     {
+      "label": "Genesis 21:1–3",
+      "code": "GEN",
+      "from": [
+       21,
+       1
+      ],
+      "to": [
+       21,
+       3
+      ]
+     },
+     {
+      "label": "Hebrews 11:11",
+      "code": "HEB",
+      "from": [
+       11,
+       11
+      ],
+      "to": [
+       11,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Miriam's Song",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Exodus 15:20–21",
+      "code": "EXO",
+      "from": [
+       15,
+       20
+      ],
+      "to": [
+       15,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Deborah, a Mother in Israel",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Judges 4:4–9",
+      "code": "JDG",
+      "from": [
+       4,
+       4
+      ],
+      "to": [
+       4,
+       9
+      ]
+     },
+     {
+      "label": "Judges 5:1–7",
+      "code": "JDG",
+      "from": [
+       5,
+       1
+      ],
+      "to": [
+       5,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ruth: Whither Thou Goest",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ruth 1:16–17",
+      "code": "RUT",
+      "from": [
+       1,
+       16
+      ],
+      "to": [
+       1,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hannah Prays",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Samuel 1:9–20",
+      "code": "1SA",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Abigail's Wisdom",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Samuel 25:32–35",
+      "code": "1SA",
+      "from": [
+       25,
+       32
+      ],
+      "to": [
+       25,
+       35
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Esther: For Such a Time as This",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Esther 4:13–16",
+      "code": "EST",
+      "from": [
+       4,
+       13
+      ],
+      "to": [
+       4,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A Virtuous Woman",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 31:10–31",
+      "code": "PRO",
+      "from": [
+       31,
+       10
+      ],
+      "to": [
+       31,
+       31
+      ]
+     }
+    ]
+   },
+   {
+    "title": "God Is in the Midst of Her",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 46:5",
+      "code": "PSA",
+      "from": [
+       46,
+       5
+      ],
+      "to": [
+       46,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mary's Faith",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 1:26–38",
+      "code": "LUK",
+      "from": [
+       1,
+       26
+      ],
+      "to": [
+       1,
+       38
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mary Magnifies the Lord",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 1:46–55",
+      "code": "LUK",
+      "from": [
+       1,
+       46
+      ],
+      "to": [
+       1,
+       55
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Anna the Prophetess",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 2:36–38",
+      "code": "LUK",
+      "from": [
+       2,
+       36
+      ],
+      "to": [
+       2,
+       38
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Woman Who Touched His Garment",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 8:43–48",
+      "code": "LUK",
+      "from": [
+       8,
+       43
+      ],
+      "to": [
+       8,
+       48
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mary Hath Chosen the Good Part",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 10:38–42",
+      "code": "LUK",
+      "from": [
+       10,
+       38
+      ],
+      "to": [
+       10,
+       42
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Woman at the Well",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 4:7–14",
+      "code": "JOH",
+      "from": [
+       4,
+       7
+      ],
+      "to": [
+       4,
+       14
+      ]
+     },
+     {
+      "label": "John 4:28–29",
+      "code": "JOH",
+      "from": [
+       4,
+       28
+      ],
+      "to": [
+       4,
+       29
+      ]
+     },
+     {
+      "label": "John 4:39",
+      "code": "JOH",
+      "from": [
+       4,
+       39
+      ],
+      "to": [
+       4,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Widow's Mites",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Mark 12:41–44",
+      "code": "MAR",
+      "from": [
+       12,
+       41
+      ],
+      "to": [
+       12,
+       44
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mary Magdalene Sees the Risen Lord",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 20:11–18",
+      "code": "JOH",
+      "from": [
+       20,
+       11
+      ],
+      "to": [
+       20,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lydia",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Acts 16:13–15",
+      "code": "ACT",
+      "from": [
+       16,
+       13
+      ],
+      "to": [
+       16,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phebe and Priscilla",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 16:1–4",
+      "code": "ROM",
+      "from": [
+       16,
+       1
+      ],
+      "to": [
+       16,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Hidden Beauty of the Heart",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Peter 3:3–4",
+      "code": "1PE",
+      "from": [
+       3,
+       3
+      ],
+      "to": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Strength and Honour",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 31:25–30",
+      "code": "PRO",
+      "from": [
+       31,
+       25
+      ],
+      "to": [
+       31,
+       30
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "police",
+  "name": "The Police",
+  "about": "Verses for police officers and all who keep the peace: justice, courage, protection and service.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Blessed Are the Peacemakers",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 5:9",
+      "code": "MAT",
+      "from": [
+       5,
+       9
+      ],
+      "to": [
+       5,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Minister of God for Good",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 13:1–7",
+      "code": "ROM",
+      "from": [
+       13,
+       1
+      ],
+      "to": [
+       13,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Justice and Judgment",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Deuteronomy 16:18–20",
+      "code": "DEU",
+      "from": [
+       16,
+       18
+      ],
+      "to": [
+       16,
+       20
+      ]
+     },
+     {
+      "label": "Proverbs 21:15",
+      "code": "PRO",
+      "from": [
+       21,
+       15
+      ],
+      "to": [
+       21,
+       15
+      ]
+     },
+     {
+      "label": "Proverbs 21:3",
+      "code": "PRO",
+      "from": [
+       21,
+       3
+      ],
+      "to": [
+       21,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Defend the Poor and Fatherless",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 82:3–4",
+      "code": "PSA",
+      "from": [
+       82,
+       3
+      ],
+      "to": [
+       82,
+       4
+      ]
+     },
+     {
+      "label": "Isaiah 1:17",
+      "code": "ISA",
+      "from": [
+       1,
+       17
+      ],
+      "to": [
+       1,
+       17
+      ]
+     },
+     {
+      "label": "Proverbs 31:8–9",
+      "code": "PRO",
+      "from": [
+       31,
+       8
+      ],
+      "to": [
+       31,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Do Justly, Love Mercy",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Micah 6:8",
+      "code": "MIC",
+      "from": [
+       6,
+       8
+      ],
+      "to": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Counsel to Soldiers",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Luke 3:14",
+      "code": "LUK",
+      "from": [
+       3,
+       14
+      ],
+      "to": [
+       3,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Here Am I; Send Me",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 6:8",
+      "code": "ISA",
+      "from": [
+       6,
+       8
+      ],
+      "to": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bold as a Lion",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 28:1",
+      "code": "PRO",
+      "from": [
+       28,
+       1
+      ],
+      "to": [
+       28,
+       1
+      ]
+     },
+     {
+      "label": "Joshua 1:9",
+      "code": "JOS",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Greater Love Hath No Man",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 15:13",
+      "code": "JOH",
+      "from": [
+       15,
+       13
+      ],
+      "to": [
+       15,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "My Fortress and My Deliverer",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 18:1–3",
+      "code": "PSA",
+      "from": [
+       18,
+       1
+      ],
+      "to": [
+       18,
+       3
+      ]
+     },
+     {
+      "label": "Psalms 144:1–2",
+      "code": "PSA",
+      "from": [
+       144,
+       1
+      ],
+      "to": [
+       144,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "He Shall Give His Angels Charge",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 91:9–12",
+      "code": "PSA",
+      "from": [
+       91,
+       9
+      ],
+      "to": [
+       91,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Rescue Those in Danger",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 24:11–12",
+      "code": "PRO",
+      "from": [
+       24,
+       11
+      ],
+      "to": [
+       24,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Fight for Your Families",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Nehemiah 4:14",
+      "code": "NEH",
+      "from": [
+       4,
+       14
+      ],
+      "to": [
+       4,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Take Unto You the Whole Armour of God",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 6:10–18",
+      "code": "EPH",
+      "from": [
+       6,
+       10
+      ],
+      "to": [
+       6,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pray for Those in Authority",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Timothy 2:1–3",
+      "code": "1TI",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       3
+      ]
+     },
+     {
+      "label": "1 Peter 2:13–17",
+      "code": "1PE",
+      "from": [
+       2,
+       13
+      ],
+      "to": [
+       2,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Lord Is Thy Keeper",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 121:5–8",
+      "code": "PSA",
+      "from": [
+       121,
+       5
+      ],
+      "to": [
+       121,
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "patriots",
+  "name": "USA Patriots Bible",
+  "about": "Verses on liberty, nationhood and duty that Americans have long quoted, beginning with the Liberty Bell's verse.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Proclaim Liberty",
+    "art": null,
+    "note": "The first part of this verse is inscribed on the Liberty Bell in Philadelphia.",
+    "passages": [
+     {
+      "label": "Leviticus 25:10",
+      "code": "LEV",
+      "from": [
+       25,
+       10
+      ],
+      "to": [
+       25,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Blessed Is the Nation",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 33:12",
+      "code": "PSA",
+      "from": [
+       33,
+       12
+      ],
+      "to": [
+       33,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Righteousness Exalteth a Nation",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Proverbs 14:34",
+      "code": "PRO",
+      "from": [
+       14,
+       34
+      ],
+      "to": [
+       14,
+       34
+      ]
+     },
+     {
+      "label": "Proverbs 29:2",
+      "code": "PRO",
+      "from": [
+       29,
+       2
+      ],
+      "to": [
+       29,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "If My People",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Chronicles 7:14",
+      "code": "2CH",
+      "from": [
+       7,
+       14
+      ],
+      "to": [
+       7,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Where the Spirit of the Lord Is",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "2 Corinthians 3:17",
+      "code": "2CO",
+      "from": [
+       3,
+       17
+      ],
+      "to": [
+       3,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Stand Fast in Liberty",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Galatians 5:1",
+      "code": "GAL",
+      "from": [
+       5,
+       1
+      ],
+      "to": [
+       5,
+       1
+      ]
+     },
+     {
+      "label": "Galatians 5:13",
+      "code": "GAL",
+      "from": [
+       5,
+       13
+      ],
+      "to": [
+       5,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Truth Shall Make You Free",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 8:31–32",
+      "code": "JOH",
+      "from": [
+       8,
+       31
+      ],
+      "to": [
+       8,
+       32
+      ]
+     },
+     {
+      "label": "John 8:36",
+      "code": "JOH",
+      "from": [
+       8,
+       36
+      ],
+      "to": [
+       8,
+       36
+      ]
+     }
+    ]
+   },
+   {
+    "title": "As Free, Yet as Servants of God",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Peter 2:16–17",
+      "code": "1PE",
+      "from": [
+       2,
+       16
+      ],
+      "to": [
+       2,
+       17
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Perfect Law of Liberty",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "James 1:25",
+      "code": "JAM",
+      "from": [
+       1,
+       25
+      ],
+      "to": [
+       1,
+       25
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Liberty to the Captives",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Isaiah 61:1",
+      "code": "ISA",
+      "from": [
+       61,
+       1
+      ],
+      "to": [
+       61,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Except the Lord Build the House",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Psalms 127:1",
+      "code": "PSA",
+      "from": [
+       127,
+       1
+      ],
+      "to": [
+       127,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Remember the Lord in Plenty",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Deuteronomy 8:10–11",
+      "code": "DEU",
+      "from": [
+       8,
+       10
+      ],
+      "to": [
+       8,
+       11
+      ]
+     },
+     {
+      "label": "Deuteronomy 8:17–18",
+      "code": "DEU",
+      "from": [
+       8,
+       17
+      ],
+      "to": [
+       8,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Render unto Caesar",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 22:21",
+      "code": "MAT",
+      "from": [
+       22,
+       21
+      ],
+      "to": [
+       22,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pray for Kings and All in Authority",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Timothy 2:1–2",
+      "code": "1TI",
+      "from": [
+       2,
+       1
+      ],
+      "to": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Under His Own Vine and Fig Tree",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Micah 4:3–4",
+      "code": "MIC",
+      "from": [
+       4,
+       3
+      ],
+      "to": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Be Strong and of a Good Courage",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Joshua 1:9",
+      "code": "JOS",
+      "from": [
+       1,
+       9
+      ],
+      "to": [
+       1,
+       9
+      ]
+     },
+     {
+      "label": "Deuteronomy 31:6",
+      "code": "DEU",
+      "from": [
+       31,
+       6
+      ],
+      "to": [
+       31,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Greater Love Hath No Man",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 15:13",
+      "code": "JOH",
+      "from": [
+       15,
+       13
+      ],
+      "to": [
+       15,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Blessed Are the Peacemakers",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 5:9",
+      "code": "MAT",
+      "from": [
+       5,
+       9
+      ],
+      "to": [
+       5,
+       9
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ile",
+  "name": "I LOVE EVERYBODY (ILE) Bible",
+  "about": "The Bible's message of love: love God, love your neighbour, love one another, even love your enemies.",
+  "kind": "collection",
+  "sections": [
+   {
+    "title": "Love Never Faileth",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Corinthians 13",
+      "code": "1CO",
+      "from": [
+       13,
+       1
+      ],
+      "to": [
+       13,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A New Commandment",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 13:34–35",
+      "code": "JOH",
+      "from": [
+       13,
+       34
+      ],
+      "to": [
+       13,
+       35
+      ]
+     },
+     {
+      "label": "John 15:12–13",
+      "code": "JOH",
+      "from": [
+       15,
+       12
+      ],
+      "to": [
+       15,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "title": "God Is Love",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 John 4:7–21",
+      "code": "1JO",
+      "from": [
+       4,
+       7
+      ],
+      "to": [
+       4,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Great Commandments",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 22:36–40",
+      "code": "MAT",
+      "from": [
+       22,
+       36
+      ],
+      "to": [
+       22,
+       40
+      ]
+     },
+     {
+      "label": "Deuteronomy 6:5",
+      "code": "DEU",
+      "from": [
+       6,
+       5
+      ],
+      "to": [
+       6,
+       5
+      ]
+     },
+     {
+      "label": "Leviticus 19:18",
+      "code": "LEV",
+      "from": [
+       19,
+       18
+      ],
+      "to": [
+       19,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Love Your Enemies",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Matthew 5:43–48",
+      "code": "MAT",
+      "from": [
+       5,
+       43
+      ],
+      "to": [
+       5,
+       48
+      ]
+     },
+     {
+      "label": "Luke 6:27–36",
+      "code": "LUK",
+      "from": [
+       6,
+       27
+      ],
+      "to": [
+       6,
+       36
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Love Fulfils the Law",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 13:8–10",
+      "code": "ROM",
+      "from": [
+       13,
+       8
+      ],
+      "to": [
+       13,
+       10
+      ]
+     },
+     {
+      "label": "Galatians 5:13–14",
+      "code": "GAL",
+      "from": [
+       5,
+       13
+      ],
+      "to": [
+       5,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Love Without Dissimulation",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Romans 12:9–21",
+      "code": "ROM",
+      "from": [
+       12,
+       9
+      ],
+      "to": [
+       12,
+       21
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In Deed and in Truth",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 John 3:16–18",
+      "code": "1JO",
+      "from": [
+       3,
+       16
+      ],
+      "to": [
+       3,
+       18
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Above All Things",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "1 Peter 4:8",
+      "code": "1PE",
+      "from": [
+       4,
+       8
+      ],
+      "to": [
+       4,
+       8
+      ]
+     },
+     {
+      "label": "Proverbs 10:12",
+      "code": "PRO",
+      "from": [
+       10,
+       12
+      ],
+      "to": [
+       10,
+       12
+      ]
+     },
+     {
+      "label": "Colossians 3:12–14",
+      "code": "COL",
+      "from": [
+       3,
+       12
+      ],
+      "to": [
+       3,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Kind One to Another",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Ephesians 4:1–3",
+      "code": "EPH",
+      "from": [
+       4,
+       1
+      ],
+      "to": [
+       4,
+       3
+      ]
+     },
+     {
+      "label": "Ephesians 4:31–32",
+      "code": "EPH",
+      "from": [
+       4,
+       31
+      ],
+      "to": [
+       4,
+       32
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Love Is Strong as Death",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "Song of Solomon 8:6–7",
+      "code": "SOL",
+      "from": [
+       8,
+       6
+      ],
+      "to": [
+       8,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "title": "God So Loved the World",
+    "art": null,
+    "note": null,
+    "passages": [
+     {
+      "label": "John 3:16–17",
+      "code": "JOH",
+      "from": [
+       3,
+       16
+      ],
+      "to": [
+       3,
+       17
+      ]
+     },
+     {
+      "label": "Romans 5:8",
+      "code": "ROM",
+      "from": [
+       5,
+       8
+      ],
+      "to": [
+       5,
+       8
+      ]
+     },
+     {
+      "label": "Romans 8:35–39",
+      "code": "ROM",
+      "from": [
+       8,
+       35
+      ],
+      "to": [
+       8,
+       39
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

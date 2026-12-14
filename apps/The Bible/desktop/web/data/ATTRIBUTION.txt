@@ -1,0 +1,18 @@
+Text data: King James Version (Authorized Version), standardized 1769 text.
+
+Source: eBible.org eng-kjv_vpl archive, linked from the King James Version
+public-domain notice at https://ebible.org/eng-kjv/copyright.htm. The archive
+credits CrossWire Bible Society and eBible.org. The included file is the
+verse-per-line text export, filtered to the 66-book Protestant canon. The
+source archive also contains Apocrypha/Deuterocanon; those books are not
+included in this reader.
+
+The source notice describes the text as public domain outside the United
+Kingdom and states that permission is required to print the translation or
+import printed copies into the UK. It does not resolve rights for a digital
+game distribution; confirm applicable UK rights before release there.
+
+The original user-provided OCR file remains unchanged. This app uses the clean
+eBible verse export because the OCR file has page artifacts, mixed-in notes,
+and corrupted verse numbers. Leading paragraph markers are removed for display;
+bracketed words from the source text are retained.
