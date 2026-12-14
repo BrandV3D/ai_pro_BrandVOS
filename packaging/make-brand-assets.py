@@ -1,4 +1,4 @@
-"""Builds every Brand V OS logo file from the master icon in "OS Icon/".
+"""Builds Brand V OS logo and installer assets from the icons in "OS Icon/".
 
 Run from anywhere:  python3 packaging/make-brand-assets.py
 Needs Pillow (pip install pillow).
@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 MASTER = ROOT / "OS Icon" / "BrandVOS_ICON.png"
+APP_ICON = ROOT / "OS Icon" / "BrandVOS_ICON512.png"
 BRAND_DIR = ROOT / "images" / "brand"
 BUILD_DIR = ROOT / "packaging" / "desktop" / "build"
 
@@ -56,12 +57,14 @@ def sidebar(logo):
 def main():
     if not MASTER.exists():
         raise SystemExit(f"Master icon not found: {MASTER}")
+    if not APP_ICON.exists():
+        raise SystemExit(f"App icon not found: {APP_ICON}")
     logo = square_logo(Image.open(MASTER).convert("RGBA"))
     BRAND_DIR.mkdir(parents=True, exist_ok=True)
     for size in (64, 256, 512):
         logo.resize((size, size), Image.LANCZOS).save(BRAND_DIR / f"brandv-logo-{size}.png", optimize=True)
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
-    logo.resize((1024, 1024), Image.LANCZOS).save(BUILD_DIR / "icon.png", optimize=True)
+    Image.open(APP_ICON).convert("RGBA").save(BUILD_DIR / "icon.png", optimize=True)
     art = sidebar(logo)
     art.save(BUILD_DIR / "installerSidebar.bmp")
     art.save(BUILD_DIR / "uninstallerSidebar.bmp")

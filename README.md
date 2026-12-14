@@ -1,4 +1,4 @@
-<p align="center"><img src="images/brand/brandv-logo-256.png" alt="Brand V OS logo" width="160"></p>
+<p align="center"><img src="OS%20Icon/BrandVOS_ICON512.png" alt="Brand V OS app icon" width="160"></p>
 
 # Brand V OS
 
@@ -18,7 +18,7 @@ Orb Studio calls a 1,000,000-Orb system one Gal, with a maximum of 3,000,000 Lin
 
 ## Apps and desktop backgrounds
 
-Open **Apps & Utilities** from the desktop or taskbar to browse 26 starter operating-system apps, 15 utilities, and any `.bvs` apps you install. The app catalog uses the supplied icon sheet. File Explorer, Recycle Bin, Calculator, Calendar, Notes, Paint, local contacts and mail drafts, browser links, local cloud-vault storage, and the included utilities have basic browser-based interactions. Terminal commands are simulated; Cloud Drive is local-only, Network's offline switch is simulated, and system/disk tools cannot inspect or control the host computer.
+The desktop includes shortcuts for all 27 starter operating-system apps and 15 utilities; scroll the desktop shortcut area to reach the full list. Included apps, installed `.bvs` apps, and apps added from the computer in the desktop edition also get shortcuts. Open **Apps & Utilities** from its desktop shortcut or the taskbar to browse the catalog. The app catalog uses the supplied icon sheet. File Explorer, Recycle Bin, Calculator, Calendar, Notes, Paint, local contacts and mail drafts, browser links, local cloud-vault storage, and the included utilities have basic browser-based interactions. Terminal commands are simulated; Cloud Drive is local-only, Network's offline switch is simulated, and system/disk tools cannot inspect or control the host computer.
 
 Open **Settings** to switch themes or choose from 20 built-in abstract backgrounds. PNG, JPEG, WebP, and GIF backgrounds can also be added and are saved in this browser (2 MB maximum per image). The project introduction is in Settings rather than the center of the desktop.
 
@@ -116,4 +116,4 @@ npm run dist        # or dist:mac, dist:win, dist:linux
 
 Brand V OS is open source under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution. Copyright 2026 Brandon Michael Volpe.
 
-The Brand V name and logo (the master file `OS Icon/BrandVOS_ICON.png` and the sizes made from it in `images/brand/`) identify Brand V OS. To change the logo everywhere, replace `OS Icon/BrandVOS_ICON.png` and run `python3 packaging/make-brand-assets.py`. Section 6 of the Apache License does not grant permission to use them, except to describe where the software comes from.
+The transparent Brand V OS mark is `OS Icon/BrandVOS_ICON.png`; the square app icon is `OS Icon/BrandVOS_ICON512.png`. The desktop app and included-app cards use the square icon, while the page, menus, and installer branding use the transparent mark where appropriate. To regenerate platform assets, run `python3 packaging/make-brand-assets.py`. Section 6 of the Apache License does not grant permission to use the Brand V name or logo, except to describe where the software comes from.

@@ -1,5 +1,5 @@
 // Copies the Brand V OS web files into packaging/desktop/app for the installers.
-import { cpSync, existsSync, readFileSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -20,6 +20,13 @@ for (const entry of entries) {
   const from = join(root, entry);
   if (!existsSync(from)) continue;
   cpSync(from, join(out, entry), { recursive: true, filter: keep });
+}
+const appIconDir = join(out, "OS Icon");
+mkdirSync(appIconDir, { recursive: true });
+for (const icon of ["BrandVOS_ICON.png", "BrandVOS_ICON512.png"]) {
+  const from = join(root, "OS Icon", icon);
+  if (!existsSync(from)) throw new Error(`Missing Brand V OS icon: ${from}`);
+  cpSync(from, join(appIconDir, icon));
 }
 // Included apps: only the files each app needs at run time (no build folders, installers or node_modules).
 const preworkx = (name, extra = []) => [`PreWorkx/PreWorkx ${name}`, ["index.html", "PreWorkx_Logo.png", `PreWorkx_${name.replace(/ /g, "_")}_Logo_Apps.png`, ...extra]];

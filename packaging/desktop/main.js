@@ -169,7 +169,7 @@ async function offerLinuxSelfInstall(win) {
     if (path.resolve(appImage) !== target) await fs.copyFile(appImage, target);
     await fs.chmod(target, 0o755);
     await fs.mkdir(LINUX_ICON_DIR, { recursive: true });
-    await fs.copyFile(path.join(APP_ROOT, "images", "brand", "brandv-logo-512.png"), path.join(LINUX_ICON_DIR, "brandvos.png"));
+    await fs.copyFile(path.join(APP_ROOT, "OS Icon", "BrandVOS_ICON512.png"), path.join(LINUX_ICON_DIR, "brandvos.png"));
     await writeLinuxLauncher({ id: "brandvos", name: "Brand V OS 2026", exec: target, icon: "brandvos", comment: "Brand V OS desktop", wmClass: "brandvos" });
     await dialog.showMessageBox(win, { type: "info", message: "Brand V OS is installed.", detail: "Find it in your app menu. You can delete the file you downloaded." });
   } catch (error) {
@@ -398,7 +398,7 @@ function createWindow() {
     minHeight: 600,
     backgroundColor: "#0b1322",
     title: "Brand V OS 2026",
-    icon: path.join(__dirname, "app", "images", "brand", "brandv-logo-512.png"),
+    icon: path.join(__dirname, "app", "OS Icon", "BrandVOS_ICON512.png"),
     autoHideMenuBar: true,
     show: false,
     webPreferences: {
