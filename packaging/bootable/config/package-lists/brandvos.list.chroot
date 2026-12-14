@@ -1,0 +1,54 @@
+# Packages in the Brand V OS bootable edition (Debian 12 "bookworm").
+
+# Boot and system
+live-boot
+live-config
+live-config-systemd
+systemd-sysv
+sudo
+dbus-user-session
+
+# Display: cage shows exactly one app full screen (Brand V OS); Xwayland runs X11 apps
+cage
+xwayland
+seatd
+
+# Brand V OS (Electron) needs these libraries
+libgtk-3-0
+libnss3
+libasound2
+libgbm1
+libxshmfence1
+libxkbcommon0
+libdrm2
+libatk-bridge2.0-0
+libcups2
+libxss1
+libxtst6
+libsecret-1-0
+xdg-utils
+
+# Graphics drivers (Intel, AMD, NVIDIA open source, virtual machines)
+mesa-vulkan-drivers
+libgl1-mesa-dri
+
+# Sound
+pipewire-audio
+wireplumber
+
+# Network and Wi-Fi (nmtui on the second console sets up Wi-Fi until Brand V OS has its own settings)
+network-manager
+firmware-linux-free
+firmware-misc-nonfree
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+
+# Running Linux apps from App Installer
+flatpak
+libfuse2
+squashfs-tools
+
+# Fonts
+fonts-noto-core
+fonts-noto-color-emoji

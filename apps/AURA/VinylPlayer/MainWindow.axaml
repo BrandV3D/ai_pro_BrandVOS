@@ -1,0 +1,405 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vp="using:VinylPlayer"
+        x:Class="VinylPlayer.MainWindow"
+        Title="AURA"
+        Icon="avares://AURA/Assets/aura-256.png"
+        Width="1320" Height="800" MinWidth="1000" MinHeight="600"
+        Background="#12151b">
+  <Window.Styles>
+    <Style Selector="TextBlock.playing">
+      <Setter Property="Foreground" Value="#4d9bff" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+    </Style>
+    <Style Selector="TextBlock.dim"><Setter Property="Opacity" Value="0.6" /></Style>
+    <Style Selector="TextBlock.section">
+      <Setter Property="FontSize" Value="12" />
+      <Setter Property="Opacity" Value="0.55" />
+      <Setter Property="LetterSpacing" Value="1" />
+      <Setter Property="Margin" Value="12,18,0,6" />
+    </Style>
+
+    <Style Selector="Button.nav">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="HorizontalContentAlignment" Value="Left" />
+      <Setter Property="Padding" Value="12,8" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="FontSize" Value="15" />
+      <Setter Property="Margin" Value="0,1" />
+    </Style>
+    <Style Selector="Button.nav:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#1e232c" />
+    </Style>
+    <Style Selector="Button.nav.active /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#2c313c" />
+    </Style>
+
+    <Style Selector="Button.flat, ToggleButton.flat">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Padding" Value="8,4" />
+      <Setter Property="FontSize" Value="18" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Button.flat:pointerover /template/ ContentPresenter#PART_ContentPresenter, ToggleButton.flat:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#252a34" />
+    </Style>
+    <Style Selector="ToggleButton.flat:checked /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#1d3a63" />
+    </Style>
+    <Style Selector="Button.big"><Setter Property="FontSize" Value="26" /></Style>
+    <Style Selector="Button.accent">
+      <Setter Property="Background" Value="#4d9bff" />
+      <Setter Property="Foreground" Value="#08121f" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+    </Style>
+    <Style Selector="Button.card">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Padding" Value="0" />
+      <Setter Property="HorizontalAlignment" Value="Left" />
+      <Setter Property="HorizontalContentAlignment" Value="Left" />
+    </Style>
+    <Style Selector="Button.card:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent" />
+    </Style>
+    <Style Selector="Button.card:pointerover Border.cover"><Setter Property="Opacity" Value="0.85" /></Style>
+    <Style Selector="TabItem"><Setter Property="FontSize" Value="15" /></Style>
+  </Window.Styles>
+
+  <Grid RowDefinitions="68,*,Auto">
+    <!-- TOP BAR -->
+    <Border Grid.Row="0" Background="#0c0e13" BorderBrush="#1f232b" BorderThickness="0,0,0,1">
+      <Grid ColumnDefinitions="230,Auto,*,Auto">
+        <StackPanel Orientation="Horizontal" Spacing="10" Margin="18,0" VerticalAlignment="Center">
+          <Image Source="avares://AURA/Assets/aura-256.png" Width="36" Height="36" />
+          <TextBlock Text="AURA" FontSize="24" FontWeight="Bold" LetterSpacing="3" VerticalAlignment="Center" />
+        </StackPanel>
+
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="12,0,0,0" VerticalAlignment="Center">
+          <Button x:Name="BackBtn" Content="‹" Classes="flat big" />
+          <Button x:Name="FwdBtn" Content="›" Classes="flat big" />
+        </StackPanel>
+
+        <StackPanel Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center" MinWidth="460" MaxWidth="640" Margin="16,0" Spacing="0">
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="6">
+            <ToggleButton x:Name="ShuffleBtn" Content="🔀" Classes="flat" ToolTip.Tip="Shuffle" />
+            <Button x:Name="PrevBtn" Content="⏮" Classes="flat" />
+            <Button x:Name="PlayBtn" Content="▶" Classes="flat big" Width="52" />
+            <Button x:Name="StopBtn" Content="⏹" Classes="flat" />
+            <Button x:Name="NextBtn" Content="⏭" Classes="flat" />
+            <ToggleButton x:Name="RepeatBtn" Content="🔁" Classes="flat" ToolTip.Tip="Repeat all" />
+          </StackPanel>
+          <Grid ColumnDefinitions="Auto,*,Auto" Height="22">
+            <TextBlock x:Name="TimeText" Text="0:00" FontSize="12" Opacity="0.7" Width="50" VerticalAlignment="Center" />
+            <Slider x:Name="SeekSlider" Grid.Column="1" Minimum="0" Maximum="1000" Value="0" VerticalAlignment="Center" />
+            <TextBlock x:Name="DurationText" Grid.Column="2" Text="0:00" FontSize="12" Opacity="0.7" Width="50" TextAlignment="Right" VerticalAlignment="Center" />
+          </Grid>
+        </StackPanel>
+
+        <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="10" Margin="0,0,18,0" VerticalAlignment="Center">
+          <TextBlock Text="🔈" VerticalAlignment="Center" Opacity="0.7" />
+          <Slider x:Name="VolumeSlider" Minimum="0" Maximum="200" Value="100" Width="120" VerticalAlignment="Center" />
+          <TextBlock x:Name="VolumeText" Text="100%" Width="44" FontSize="12" Opacity="0.7" VerticalAlignment="Center" />
+          <Border Width="1" Height="30" Background="#2a2f39" Margin="6,0" />
+          <Border Width="44" Height="44" CornerRadius="6" ClipToBounds="True" Background="#232730">
+            <Grid>
+              <TextBlock Text="♪" FontSize="22" Opacity="0.3" HorizontalAlignment="Center" VerticalAlignment="Center" />
+              <vp:ArtView x:Name="MiniArt" Width="44" Height="44" />
+            </Grid>
+          </Border>
+          <StackPanel VerticalAlignment="Center" Width="120">
+            <TextBlock x:Name="MiniTitle" Text="Nothing playing" FontSize="13" TextTrimming="CharacterEllipsis" />
+            <TextBlock x:Name="MiniArtist" FontSize="12" Classes="dim" TextTrimming="CharacterEllipsis" />
+            <TextBlock x:Name="MiniQuality" FontSize="11" Foreground="#4d9bff" TextTrimming="CharacterEllipsis" />
+          </StackPanel>
+          <TextBox x:Name="SearchBox" PlaceholderText="🔍 Search" Width="200" CornerRadius="16" VerticalAlignment="Center" />
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <Grid Grid.Row="1" ColumnDefinitions="230,*,310">
+      <!-- SIDEBAR -->
+      <Border Grid.Column="0" Background="#161a21" BorderBrush="#1f232b" BorderThickness="0,0,1,0">
+        <Grid RowDefinitions="*,Auto">
+          <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto" Padding="10,4">
+            <StackPanel x:Name="NavPanel" />
+          </ScrollViewer>
+          <Border Grid.Row="1" BorderBrush="#242932" BorderThickness="0,1,0,0" Padding="16,12">
+            <StackPanel Spacing="8">
+              <TextBlock Text="STREAM DETAILS" FontSize="12" Opacity="0.55" LetterSpacing="1" />
+              <StackPanel><TextBlock Text="FORMAT" FontSize="10" Opacity="0.5" /><TextBlock x:Name="DetFormat" Text="—" FontSize="14" /></StackPanel>
+              <StackPanel><TextBlock Text="BITRATE" FontSize="10" Opacity="0.5" /><TextBlock x:Name="DetBitrate" Text="—" FontSize="14" /></StackPanel>
+              <StackPanel><TextBlock Text="SAMPLING" FontSize="10" Opacity="0.5" /><TextBlock x:Name="DetSample" Text="—" FontSize="14" /></StackPanel>
+              <StackPanel><TextBlock Text="SIZE" FontSize="10" Opacity="0.5" /><TextBlock x:Name="DetSize" Text="—" FontSize="14" /></StackPanel>
+            </StackPanel>
+          </Border>
+        </Grid>
+      </Border>
+
+      <!-- CONTENT -->
+      <Grid Grid.Column="1" RowDefinitions="Auto,Auto,*">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" Margin="28,22,24,6">
+          <StackPanel>
+            <TextBlock x:Name="TitleText" Text="Home" FontSize="30" FontWeight="SemiBold" />
+            <TextBlock x:Name="SubtitleText" FontSize="13" Classes="dim" Margin="0,2,0,0" />
+          </StackPanel>
+          <Button Grid.Column="1" Content="＋ Library ▾" VerticalAlignment="Top" CornerRadius="16" Padding="14,6">
+            <Button.Flyout>
+              <MenuFlyout>
+                <MenuItem Header="Add Files…" Click="OnAddFiles" />
+                <MenuItem Header="Add Folder…" Click="OnAddFolder" />
+                <MenuItem Header="Open &amp; Play File…" Click="OnOpenFile" />
+                <Separator />
+                <MenuItem Header="Export Library…" Click="OnExport" />
+                <MenuItem Header="Import Library…" Click="OnImport" />
+                <Separator />
+                <MenuItem Header="Clear Library" Click="OnClear" />
+              </MenuFlyout>
+            </Button.Flyout>
+          </Button>
+        </Grid>
+
+        <Border Grid.Row="1" Margin="28,0,24,0">
+          <StackPanel>
+            <StackPanel x:Name="HomeBar" Orientation="Horizontal" Spacing="8" Margin="0,6,0,10" IsVisible="False">
+              <Button Content="🔀 Shuffle All" Classes="accent" CornerRadius="16" Padding="16,6" Click="OnShuffleAll" />
+              <Button Content="＋ Add Folder" CornerRadius="16" Padding="16,6" Click="OnAddFolder" />
+            </StackPanel>
+            <Grid x:Name="DetailHeader" ColumnDefinitions="Auto,*" Margin="0,8,0,12" IsVisible="False">
+              <Border Width="150" Height="150" CornerRadius="8" ClipToBounds="True" Background="#232730">
+                <Grid>
+                  <TextBlock Text="♪" FontSize="56" Opacity="0.25" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  <vp:ArtView x:Name="DetailArt" Width="150" Height="150" />
+                </Grid>
+              </Border>
+              <StackPanel Grid.Column="1" VerticalAlignment="Bottom" Margin="18,0,0,0" Spacing="8">
+                <TextBlock x:Name="DetailTitle" FontSize="24" FontWeight="SemiBold" TextWrapping="Wrap" />
+                <TextBlock x:Name="DetailSub" Classes="dim" />
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                  <Button Content="▶ Play" Classes="accent" CornerRadius="16" Padding="18,6" Click="OnDetailPlay" />
+                  <Button Content="🔀 Shuffle" CornerRadius="16" Padding="18,6" Click="OnDetailShuffle" />
+                </StackPanel>
+              </StackPanel>
+            </Grid>
+          </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="2">
+          <!-- Card grid: Home / Recent / Artists / Albums / Genres -->
+          <ScrollViewer x:Name="GridScroll" Padding="28,10,24,24" IsVisible="False">
+            <ItemsRepeater x:Name="GridRepeater">
+              <ItemsRepeater.Layout>
+                <UniformGridLayout MinItemWidth="160" MinItemHeight="226" MinRowSpacing="20" MinColumnSpacing="22" ItemsStretch="None" />
+              </ItemsRepeater.Layout>
+              <ItemsRepeater.ItemTemplate>
+                <DataTemplate>
+                  <Button Classes="card" Width="160">
+                    <StackPanel Spacing="4" Width="160">
+                      <Border Classes="cover" Width="160" Height="160" CornerRadius="8" ClipToBounds="True" Background="#232730">
+                        <Grid>
+                          <TextBlock Text="♪" FontSize="48" Opacity="0.25" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                          <vp:ArtView Width="160" Height="160" />
+                        </Grid>
+                      </Border>
+                      <TextBlock Text="{Binding Title}" FontSize="14" TextTrimming="CharacterEllipsis" Margin="0,4,0,0" />
+                      <TextBlock Text="{Binding Subtitle}" FontSize="12" Opacity="0.6" TextTrimming="CharacterEllipsis" />
+                    </StackPanel>
+                  </Button>
+                </DataTemplate>
+              </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+          </ScrollViewer>
+
+          <!-- Songs list -->
+          <Grid x:Name="SongsPanel" RowDefinitions="Auto,*" IsVisible="False" Margin="16,0,12,8">
+            <Grid ColumnDefinitions="44,3*,2*,2*,64,64,36" Margin="12,4,12,6">
+              <TextBlock Grid.Column="0" Text="#" Classes="dim" FontSize="12" />
+              <TextBlock Grid.Column="1" Text="TITLE" Classes="dim" FontSize="12" />
+              <TextBlock Grid.Column="2" Text="ARTIST" Classes="dim" FontSize="12" />
+              <TextBlock Grid.Column="3" Text="ALBUM" Classes="dim" FontSize="12" />
+              <TextBlock Grid.Column="4" Text="TIME" Classes="dim" FontSize="12" />
+              <TextBlock Grid.Column="5" Text="FORMAT" Classes="dim" FontSize="12" />
+            </Grid>
+            <ListBox x:Name="SongList" Grid.Row="1" Background="Transparent" SelectionMode="Multiple">
+              <ListBox.ItemsPanel>
+                <ItemsPanelTemplate><VirtualizingStackPanel /></ItemsPanelTemplate>
+              </ListBox.ItemsPanel>
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <Grid ColumnDefinitions="44,3*,2*,2*,64,64,36" Height="28">
+                    <TextBlock Text="{Binding NumberText}" Opacity="0.5" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="1" Text="{Binding Title}" Classes.playing="{Binding IsPlaying}" TextTrimming="CharacterEllipsis" Margin="0,0,8,0" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="2" Text="{Binding Artist}" Opacity="0.7" TextTrimming="CharacterEllipsis" Margin="0,0,8,0" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="3" Text="{Binding Album}" Opacity="0.7" TextTrimming="CharacterEllipsis" Margin="0,0,8,0" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="4" Text="{Binding DurationText}" Opacity="0.7" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="5" Text="{Binding Format}" Opacity="0.7" VerticalAlignment="Center" />
+                    <TextBlock Grid.Column="6" Tag="heart" Text="{Binding Heart}" Foreground="#4d9bff" FontSize="16" Cursor="Hand" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Grid>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </Grid>
+
+          <!-- Playing: full-resolution cover of the current track -->
+          <Grid x:Name="PlayingPanel" RowDefinitions="*,Auto" Margin="28,4,24,20" IsVisible="False">
+            <Border CornerRadius="10" ClipToBounds="True" HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Image x:Name="PlayingArt" Stretch="Uniform" RenderOptions.BitmapInterpolationMode="HighQuality" />
+            </Border>
+            <TextBlock x:Name="PlayingEmpty" Text="♪" FontSize="160" Opacity="0.15" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            <StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="0,16,0,0" Spacing="2">
+              <TextBlock x:Name="PlayingTitle" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Center" TextTrimming="CharacterEllipsis" />
+              <TextBlock x:Name="PlayingSub" Classes="dim" HorizontalAlignment="Center" TextTrimming="CharacterEllipsis" />
+              <TextBlock x:Name="PlayingRes" FontSize="12" Foreground="#4d9bff" HorizontalAlignment="Center" />
+            </StackPanel>
+          </Grid>
+
+          <!-- Empty library -->
+          <StackPanel x:Name="EmptyPanel" IsVisible="False" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="12">
+            <Image Source="avares://AURA/Assets/aura-wave.png" Width="360" Opacity="0.9" />
+            <TextBlock Text="Your library is empty" FontSize="20" HorizontalAlignment="Center" />
+            <TextBlock Text="Add a music folder to get started. FLAC, ALAC, DSD, MP3, Opus and more." Classes="dim" HorizontalAlignment="Center" />
+            <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Center">
+              <Button Content="＋ Add Folder" Classes="accent" CornerRadius="16" Padding="18,8" Click="OnAddFolder" />
+              <Button Content="Add Files" CornerRadius="16" Padding="18,8" Click="OnAddFiles" />
+            </StackPanel>
+          </StackPanel>
+
+          <!-- Radio -->
+          <Grid x:Name="RadioPanel" RowDefinitions="Auto,*,Auto" Margin="28,8,24,12" IsVisible="False">
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+              <Button x:Name="RadioStopBtn" Content="⏹ Stop Radio" />
+              <ToggleButton x:Name="RadioRecordToggle" Content="⏺ Record stream to file" />
+            </StackPanel>
+            <ListBox x:Name="StationList" Grid.Row="1" Background="Transparent" />
+            <TextBlock x:Name="RadioStatus" Grid.Row="2" Margin="0,8,0,0" Classes="dim" Text="Double-click a station to start listening." TextWrapping="Wrap" />
+          </Grid>
+
+          <!-- Equalizer -->
+          <ScrollViewer x:Name="EqPanel" IsVisible="False" Padding="28,8,24,12">
+            <StackPanel Spacing="14">
+              <StackPanel Orientation="Horizontal" Spacing="12">
+                <ToggleButton x:Name="EqEnable" Content="Equalizer On" />
+                <ComboBox x:Name="EqPreset" Width="180" />
+                <TextBlock Text="Preamp" VerticalAlignment="Center" Margin="12,0,0,0" />
+                <Slider x:Name="PreampSlider" Minimum="-20" Maximum="20" Value="0" Width="200" VerticalAlignment="Center" />
+                <TextBlock x:Name="PreampText" Text="0 dB" VerticalAlignment="Center" Width="50" />
+              </StackPanel>
+              <Grid x:Name="EqGrid" Height="280" />
+              <TextBlock Classes="dim" FontSize="12" TextWrapping="Wrap"
+                         Text="10-band equalizer plus preamp, applied in the decoder pipeline. Lower the preamp when boosting bands to avoid clipping." />
+            </StackPanel>
+          </ScrollViewer>
+
+          <!-- Vinyl FX -->
+          <ScrollViewer x:Name="FxPanel" IsVisible="False" Padding="28,8,24,12">
+            <StackPanel Spacing="14" MaxWidth="560" HorizontalAlignment="Left">
+              <TextBlock Text="Optional surface-noise beds layered under your music. Off by default — your audio itself is never altered." Classes="dim" TextWrapping="Wrap" />
+              <StackPanel>
+                <Grid ColumnDefinitions="*,Auto"><TextBlock Text="Crackle &amp; pops" /><TextBlock x:Name="CrackleText" Grid.Column="1" Text="0%" /></Grid>
+                <Slider x:Name="CrackleSlider" Minimum="0" Maximum="100" Value="0" />
+              </StackPanel>
+              <StackPanel>
+                <Grid ColumnDefinitions="*,Auto"><TextBlock Text="Dust, hiss &amp; hum" /><TextBlock x:Name="DustText" Grid.Column="1" Text="0%" /></Grid>
+                <Slider x:Name="DustSlider" Minimum="0" Maximum="100" Value="0" />
+              </StackPanel>
+            </StackPanel>
+          </ScrollViewer>
+
+          <!-- Output -->
+          <ScrollViewer x:Name="OutPanel" IsVisible="False" Padding="28,8,24,12">
+            <StackPanel Spacing="12" MaxWidth="560" HorizontalAlignment="Left">
+              <TextBlock Text="Output device" />
+              <ComboBox x:Name="DeviceBox" HorizontalAlignment="Stretch" />
+              <TextBlock Text="Volume goes up to 200% (software gain) for quiet recordings. Above 100% very loud masters can clip; use the preamp or lower the volume if you hear distortion." Classes="dim" FontSize="12" TextWrapping="Wrap" />
+            </StackPanel>
+          </ScrollViewer>
+        </Grid>
+      </Grid>
+
+      <!-- NOW PLAYING QUEUE -->
+      <Border Grid.Column="2" Background="#161a21" BorderBrush="#1f232b" BorderThickness="1,0,0,0">
+        <Grid RowDefinitions="Auto,*,Auto">
+          <Grid ColumnDefinitions="*,Auto" Margin="18,18,14,8">
+            <StackPanel Orientation="Horizontal" Spacing="4">
+              <Button x:Name="TabQueue" Content="Now Playing" Classes="nav active" FontSize="15" Click="OnTabQueue" />
+              <Button x:Name="TabAdv" Content="Advanced" Classes="nav" FontSize="15" Click="OnTabAdv" />
+            </StackPanel>
+            <Button x:Name="ClearBtn" Grid.Column="1" Content="Clear" Classes="flat" FontSize="12" Click="OnClearQueue" />
+          </Grid>
+          <ListBox x:Name="QueueList" Grid.Row="1" Background="Transparent" Margin="6,0">
+            <ListBox.ItemsPanel>
+              <ItemsPanelTemplate><VirtualizingStackPanel /></ItemsPanelTemplate>
+            </ListBox.ItemsPanel>
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Grid ColumnDefinitions="Auto,*,Auto" Margin="0,2">
+                  <Border Width="44" Height="44" CornerRadius="4" ClipToBounds="True" Background="#232730">
+                    <Grid>
+                      <TextBlock Text="♪" Opacity="0.3" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                      <vp:ArtView Width="44" Height="44" />
+                    </Grid>
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="10,0" VerticalAlignment="Center">
+                    <TextBlock Text="{Binding Title}" Classes.playing="{Binding IsPlaying}" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding Artist}" FontSize="12" Opacity="0.6" TextTrimming="CharacterEllipsis" />
+                  </StackPanel>
+                  <TextBlock Grid.Column="2" Text="{Binding DurationText}" FontSize="12" Opacity="0.6" VerticalAlignment="Center" />
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+          <TextBlock x:Name="QueueHint" Grid.Row="1" Text="Queue is empty.&#10;Double-click a song to play." Classes="dim" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center" />
+          <ScrollViewer x:Name="AdvPanel" Grid.Row="1" IsVisible="False" Padding="18,4,18,8">
+            <StackPanel Spacing="14">
+              <Border Background="#1b2028" CornerRadius="8" Padding="12">
+                <StackPanel Spacing="2">
+                  <TextBlock x:Name="PathStatus" Text="SIGNAL PATH" FontWeight="SemiBold" FontSize="13" Foreground="#3ddc84" />
+                  <TextBlock x:Name="PathDetail" Text="Nothing playing" FontSize="12" Opacity="0.7" TextWrapping="Wrap" />
+                </StackPanel>
+              </Border>
+              <TextBlock Text="DSP" FontSize="16" FontWeight="SemiBold" />
+              <Border Background="#1b2028" CornerRadius="8" Padding="10">
+                <StackPanel Spacing="6">
+                  <TextBlock x:Name="AdvEqName" Text="10-Band Equalizer · Off" FontSize="12" />
+                  <Canvas x:Name="EqCurve" Height="70" ClipToBounds="True" />
+                  <Button Content="Open Equalizer" Click="OnAdvEq" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" />
+                </StackPanel>
+              </Border>
+              <TextBlock Text="Output" FontSize="16" FontWeight="SemiBold" />
+              <Border Background="#1b2028" CornerRadius="8" Padding="12">
+                <StackPanel Spacing="6">
+                  <TextBlock x:Name="AdvOutput" Text="System default" FontSize="13" TextWrapping="Wrap" />
+                  <TextBlock x:Name="AdvVolume" Text="Volume 100%" FontSize="12" Opacity="0.7" />
+                  <Button Content="Choose Output Device" Click="OnAdvOut" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" />
+                </StackPanel>
+              </Border>
+            </StackPanel>
+          </ScrollViewer>
+          <Border Grid.Row="2" BorderBrush="#242932" BorderThickness="0,1,0,0" Padding="12,8">
+            <Grid ColumnDefinitions="Auto,*">
+              <Image Source="avares://AURA/Assets/aura-256.png" Width="40" Height="40" />
+              <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="4">
+                <Button x:Name="MiniPrev" Content="⏮" Classes="flat" />
+                <Button x:Name="MiniPlay" Content="▶" Classes="flat big" Width="48" />
+                <Button x:Name="MiniNext" Content="⏭" Classes="flat" />
+                <ToggleButton Content="🔀" Classes="flat" IsChecked="{Binding #ShuffleBtn.IsChecked, Mode=TwoWay}" />
+              </StackPanel>
+            </Grid>
+          </Border>
+        </Grid>
+      </Border>
+    </Grid>
+
+    <!-- NOW PLAYING BAR (full width) -->
+    <Border Grid.Row="2" Background="#0c0e13" BorderBrush="#1f232b" BorderThickness="0,1,0,0" Padding="18,8">
+      <Grid ColumnDefinitions="Auto,Auto,Auto,*">
+        <TextBlock Text="♪" Foreground="#4d9bff" FontSize="16" VerticalAlignment="Center" Margin="0,0,10,0" />
+        <TextBlock Grid.Column="1" Text="{Binding #MiniTitle.Text}" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+        <TextBlock Grid.Column="2" Text="—" FontSize="15" Foreground="#5a6170" Margin="10,0" VerticalAlignment="Center"
+                   IsVisible="{Binding #MiniArtist.Text, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+        <TextBlock Grid.Column="3" Text="{Binding #MiniArtist.Text}" FontSize="15" Foreground="#9aa3b2" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

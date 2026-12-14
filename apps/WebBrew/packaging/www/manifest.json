@@ -1,0 +1,17 @@
+{
+  "name": "WebBrew",
+  "short_name": "WebBrew",
+  "description": "A browser-inspired home for music, video, and web gaming.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07151a",
+  "theme_color": "#0b2025",
+  "icons": [
+    {
+      "src": "./Icon/WebBrewIcon.png",
+      "sizes": "2048x2048",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

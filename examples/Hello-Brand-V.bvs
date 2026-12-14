@@ -1,0 +1,17 @@
+{
+  "format": "brandvos-app",
+  "formatVersion": 1,
+  "extension": "bvs",
+  "id": "user.hello-brand-v",
+  "name": "Hello Brand V",
+  "icon": "🚀",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "files": {
+    "index.html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Hello Brand V</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <main>\n    <h1>Hello, Brand V OS!</h1>\n    <p>You have clicked <strong id=\"count\">0</strong> times.</p>\n    <button id=\"clicker\" type=\"button\">Click me</button>\n  </main>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n",
+    "style.css": "body {\n  margin: 0;\n  min-height: 100vh;\n  display: grid;\n  place-items: center;\n  font-family: system-ui, sans-serif;\n  color: #eef1ff;\n  background: linear-gradient(135deg, #111833, #2a1c4f);\n}\n\nmain { text-align: center; }\n\nbutton {\n  padding: 10px 18px;\n  border: 0;\n  border-radius: 10px;\n  color: #fff;\n  background: #7866e9;\n  font: inherit;\n  cursor: pointer;\n}\n",
+    "app.js": "let count = 0;\nconst countLabel = document.getElementById(\"count\");\n\ndocument.getElementById(\"clicker\").addEventListener(\"click\", () => {\n  count += 1;\n  countLabel.textContent = String(count);\n});\n"
+  },
+  "createdWith": "BV Code 2026 1.0.1",
+  "updatedAt": "2026-12-12T00:00:00.000Z"
+}

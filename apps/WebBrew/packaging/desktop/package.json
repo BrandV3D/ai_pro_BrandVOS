@@ -1,0 +1,66 @@
+{
+  "name": "webbrew",
+  "productName": "WebBrew",
+  "version": "1.2.0",
+  "description": "A browser-inspired home for music, video, and web gaming.",
+  "author": "WebBrew",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "prepare-web": "node ../build-web.mjs && rm -rf www && cp -R ../www www",
+    "start": "npm run prepare-web && electron .",
+    "dist:mac": "npm run prepare-web && electron-builder --mac --arm64 --x64",
+    "dist:win": "npm run prepare-web && electron-builder --win --x64",
+    "dist": "npm run prepare-web && electron-builder --mac --arm64 --x64 && electron-builder --win --x64 --arm64"
+  },
+  "build": {
+    "appId": "com.webbrew.app",
+    "productName": "WebBrew",
+    "directories": {
+      "output": "../../dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "www/**/*"
+    ],
+    "artifactName": "WebBrew-Setup-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.productivity",
+      "icon": "../../Icon/WebBrew.icns"
+    },
+    "dmg": {
+      "artifactName": "WebBrew-${version}-mac-${arch}.${ext}"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "www/Icon/WebBrewIcon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "WebBrew",
+      "artifactName": "WebBrew-Setup-${version}-windows-${arch}.${ext}"
+    },
+    "fileAssociations": [
+      {
+        "ext": [
+          "html",
+          "htm"
+        ],
+        "name": "HTML Document",
+        "description": "HTML document",
+        "role": "Viewer"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "com.webbrew.app",
+  "appName": "WebBrew",
+  "webDir": "../www",
+  "android": { "allowMixedContent": false }
+}

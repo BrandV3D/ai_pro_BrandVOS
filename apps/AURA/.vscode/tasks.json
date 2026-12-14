@@ -1,0 +1,45 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build DMG (this Mac)",
+			"type": "shell",
+			"command": "if [ \"$(uname -m)\" = arm64 ]; then ./release.sh mac-arm64; else ./release.sh mac-intel; fi",
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "Build DMGs (arm64 + intel + universal)",
+			"type": "shell",
+			"command": "./release.sh mac",
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"group": "build",
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "Build all installers (mac DMGs + win setup.exe)",
+			"type": "shell",
+			"command": "./release.sh all",
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"group": "build",
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "dotnet: build (debug exe only)",
+			"type": "dotnet",
+			"task": "build",
+			"group": "build",
+			"problemMatcher": []
+		}
+	]
+}

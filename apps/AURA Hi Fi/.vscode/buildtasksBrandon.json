@@ -1,0 +1,30 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "dist:mac:intel",
+			"problemMatcher": [],
+			"label": "npm: dist:mac:intel",
+			"detail": "npm run build:codecs && electron-builder --mac dmg --x64",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		},
+		{
+			"type": "npm",
+			"script": "dist:mac",
+			"problemMatcher": [],
+			"label": "npm: dist:mac",
+			"detail": "npm run build:codecs && electron-builder --mac dmg --arm64"
+		},
+		{
+			"type": "npm",
+			"script": "dist:win",
+			"problemMatcher": [],
+			"label": "npm: dist:win",
+			"detail": "npm run build:codecs && electron-builder --win nsis --x64"
+		}
+	]
+}

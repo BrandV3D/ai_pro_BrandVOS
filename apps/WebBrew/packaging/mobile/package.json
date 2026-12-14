@@ -1,0 +1,16 @@
+{
+  "name": "webbrew-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare-web": "node ../build-web.mjs",
+    "sync": "npm run prepare-web && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  }
+}

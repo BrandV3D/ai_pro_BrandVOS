@@ -1,0 +1,29 @@
+Brand V OS
+Copyright 2026 Brandon Michael Volpe
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Brand V name and the Brand V logo ("OS Icon/", images/brand/) are
+brand assets of Brandon Michael Volpe. As stated in section 6 of the License,
+the License does not grant permission to use them except to describe where
+the software comes from.
+
+The desktop installers are built with Electron (https://www.electronjs.org/),
+which is distributed under the MIT License and includes Chromium and other
+third-party components under their own licenses. Those license files ship
+inside each installed app.
+
+Included apps (apps/):
+
+- The Bible uses the King James Version (1769) text from eBible.org. The text
+  is in the public domain, except in the United Kingdom, where the rights are
+  vested in the Crown and it is published under Crown patent. See
+  apps/The Bible/data/ATTRIBUTION.txt.
+- AURA HIFI includes Aurora.js (MIT License) and alac.js (Apache License 2.0).
+  See apps/AURA Hi Fi/THIRD-PARTY-NOTICES.txt.
+- PreWorkx Audio Editor includes LAME (lame.all.js) and libFLAC (libflac.js).
+  LAME is licensed under the GNU Lesser General Public License; see
+  vendor/audio-codecs/LAME-LICENSE.txt and FLAC-LICENSE.txt in that app.
+- AURA (the Mac app) includes LibVLC and LibVLCSharp, licensed under the GNU
+  Lesser General Public License version 2.1, and the .NET runtime and Avalonia
+  (MIT License).

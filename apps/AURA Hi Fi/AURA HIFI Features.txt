@@ -1,0 +1,43 @@
+AURA HIFI - FEATURES
+Version 1.5.0
+
+PLAYER
+- Play locally stored audio without an internet connection.
+- Play, pause and seek controls; previous and next play another library track.
+- Shuffle, repeat and optional automatic advance to the next track.
+- Volume control, mute and adjustable dim level.
+- Display track title, duration, format, file size and playback status.
+- Toggle the track waveform and live left/right output level meters.
+
+LIBRARY
+- Add and play up to 100 tracks.
+- Desktop library remembers tracks between app launches.
+- Audio files stay in their original locations; the library saves their paths.
+- Missing or disconnected files are shown as unavailable and can be removed.
+- The browser-only library lasts for the current session.
+
+SUPPORTED AUDIO
+- Uncompressed stereo DSF and DSDIFF (DFF), from DSD64 through DSD1024.
+- MP3, FLAC and WAV, including DXD-rate PCM in supported containers.
+- Uncompressed AIFF and ALAC, including ALAC in M4A or MP4 containers.
+- Support for unusual WAV and FLAC variants depends on the browser.
+
+AUDIO OPTIONS
+- Eight DSD conversion filters with different high-frequency rolloffs.
+- Twelve equalizer effects with headroom, plus a no-effect option.
+- Audio output selection where supported by the browser or desktop app.
+
+IMPORTANT LIMITATIONS
+- SACD ISO images and DST-compressed DSD are not supported. Extract
+  uncompressed stereo DSF or DFF tracks before adding them.
+- Multichannel DSD is not supported.
+- DSD is converted to filtered 44.1 or 48 kHz PCM for playback. Other audio
+  is decoded to PCM and may be resampled. Playback is not native DSD, DoP
+  or bit-perfect.
+- Long files may take time and memory to prepare for playback.
+
+PLATFORMS
+- macOS installer for Apple silicon; an Intel build can be created separately.
+- Windows x64 installer.
+- The installers are unsigned; the macOS app is not notarized. The operating
+  system may display security warnings when installing or opening them.

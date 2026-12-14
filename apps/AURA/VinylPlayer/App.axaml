@@ -1,0 +1,8 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="VinylPlayer.App" Name="AURA"
+             RequestedThemeVariant="Dark">
+  <Application.Styles>
+    <FluentTheme><FluentTheme.Palettes><ColorPaletteResources x:Key="Dark" Accent="#4d9bff" /></FluentTheme.Palettes></FluentTheme>
+  </Application.Styles>
+</Application>

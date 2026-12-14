@@ -1,0 +1,58 @@
+{
+  "name": "aura-hifi-dsd-player",
+  "productName": "AURA HIFI",
+  "version": "1.5.0",
+  "description": "A local DSF audio player",
+  "main": "desktop/main.cjs",
+  "private": true,
+  "scripts": {
+    "build:codecs": "browserify audio-codecs.cjs -o audio-codecs.bundle.js",
+    "start": "npm run build:codecs && electron .",
+    "dist:mac": "npm run build:codecs && electron-builder --mac dmg --arm64",
+    "dist:mac:intel": "npm run build:codecs && electron-builder --mac dmg --x64",
+    "dist:win": "npm run build:codecs && electron-builder --win nsis --x64",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "alac": "0.1.0",
+    "av": "0.4.9",
+    "browserify": "17.0.1",
+    "electron": "45.2.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.aurahifi.dsdplayer",
+    "productName": "AURA HIFI",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "index.html",
+      "assets/aura-logo.png",
+      "audio-visuals.js",
+      "dsd-worker.js",
+      "audio-codecs.bundle.js",
+      "THIRD-PARTY-NOTICES.txt",
+      "APACHE-2.0.txt",
+      "desktop/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.music",
+      "target": "dmg",
+      "identity": null
+    },
+    "dmg": {
+      "artifactName": "${productName}-${version}-mac-${arch}.${ext}"
+    },
+    "win": {
+      "target": "nsis",
+      "artifactName": "${productName}-${version}-windows-${arch}-setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

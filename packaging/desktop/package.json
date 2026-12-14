@@ -1,0 +1,106 @@
+{
+  "name": "brandvos",
+  "productName": "Brand V OS 2026",
+  "version": "1.0.1",
+  "description": "Brand V OS: a browser-based desktop environment.",
+  "author": "Brandon Michael Volpe",
+  "license": "Apache-2.0",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "prepare-app": "node prepare-app.mjs",
+    "start": "npm run prepare-app && electron .",
+    "dist:mac": "npm run prepare-app && electron-builder --mac --universal",
+    "dist:win": "npm run prepare-app && electron-builder --win --x64 --arm64",
+    "dist:linux": "npm run prepare-app && electron-builder --linux --x64 --arm64",
+    "dist": "npm run dist:mac && electron-builder --win --x64 --arm64 && electron-builder --linux --x64 --arm64"
+  },
+  "desktopName": "brandvos.desktop",
+  "build": {
+    "appId": "com.brandvos.desktop",
+    "productName": "Brand V OS 2026",
+    "copyright": "Copyright 2026 Brandon Michael Volpe. Licensed under the Apache License 2.0.",
+    "directories": {
+      "output": "../../dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "app/**/*",
+      "!**/.DS_Store"
+    ],
+    "extraResources": [
+      {
+        "from": "../../LICENSE",
+        "to": "LICENSE"
+      },
+      {
+        "from": "../../NOTICE",
+        "to": "NOTICE"
+      }
+    ],
+    "artifactName": "BrandVOS-2026-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "category": "public.app-category.productivity",
+      "icon": "build/icon.png",
+      "extraResources": [
+        {
+          "from": "../../apps/AURA/dist/AURA.app",
+          "to": "native/mac/AURA.app"
+        }
+      ],
+      "x64ArchFiles": "Contents/Resources/native/mac/AURA.app/**",
+      "signIgnore": [
+        "native/mac/AURA\\.app/"
+      ]
+    },
+    "dmg": {
+      "artifactName": "BrandVOS-2026-${version}-mac-universal.${ext}"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Brand V OS 2026",
+      "license": "../../LICENSE",
+      "artifactName": "BrandVOS-2026-Setup-${version}-windows-universal.${ext}",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/uninstallerSidebar.bmp"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "icon": "build/icon.png",
+      "category": "Utility",
+      "maintainer": "Brandon Michael Volpe",
+      "synopsis": "A browser-based desktop environment",
+      "artifactName": "BrandVOS-2026-${version}-linux-${arch}.${ext}",
+      "executableName": "brandvos"
+    },
+    "electronLanguages": [
+      "en",
+      "en-US"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

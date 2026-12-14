@@ -1,0 +1,27 @@
+#!/bin/sh
+# Runs inside the new system while the image is built: unpacks Brand V OS from its AppImage.
+set -e
+
+cd /opt/brandvos
+if [ ! -f BrandVOS.AppImage ]; then
+  echo "Brand V OS AppImage is missing from /opt/brandvos" >&2
+  exit 1
+fi
+
+# The AppImage is a small ELF launcher followed by a squashfs file system. The squashfs starts where the
+# ELF section headers end (e_shoff + e_shentsize * e_shnum). Unpack it so no FUSE is needed at boot.
+shoff=$(od -An -t u8 -j 40 -N 8 BrandVOS.AppImage | tr -d ' ')
+shentsize=$(od -An -t u2 -j 58 -N 2 BrandVOS.AppImage | tr -d ' ')
+shnum=$(od -An -t u2 -j 60 -N 2 BrandVOS.AppImage | tr -d ' ')
+offset=$((shoff + shentsize * shnum))
+if [ "$(dd if=BrandVOS.AppImage bs=1 skip="$offset" count=4 2>/dev/null)" != "hsqs" ]; then
+  echo "Could not find the app inside BrandVOS.AppImage" >&2
+  exit 1
+fi
+rm -rf app
+unsquashfs -q -o "$offset" -d app BrandVOS.AppImage
+rm BrandVOS.AppImage
+chmod 755 /usr/local/bin/brandvos-session
+
+# Flathub, so App Installer can install Flatpak apps
+flatpak remote-add --system --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo || true
